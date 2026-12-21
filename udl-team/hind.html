@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><!-- frame-runtime --><!-- /frame-runtime -->
+<meta charset="UTF-8">
+<title>خريطة طريق هند</title>
+<meta name="claude:search" content="خريطة طريق تفاعلية لـ Hind Esmail، جونيور جرافيك ديزاينر بتتطور لـ Senior / Art Director في عصر الـ AI. بصيغة المتكلّم بأفعال مباشرة (أعمل/أنفّذ/أحوّل). تعرض 15 سكيل في mind map تفاعلي، كل سكيل ملخّص في نقطة + Quick win، وقسم Learning Method يشرح المنهجية (إيه تذاكري/إزاي/منين/قد إيه/Quick win) اللي تنطبق على أي سكيل، وتايم‌لاين ~15 أسبوع. مودرن، RTL، موشن خفيف، فاتح وغامق. career roadmap, skill map.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: personal career-map for Hind Esmail — first person active voice, RTL. Hero, Now->Goal, radial mind map, AI loop, timeline, learning-method lenses. Palette by the 4 skill groups. */
+:root{
+  --bg:#F7F5F1; --surface:#FFFFFF; --surface-2:#F1EDE5; --ink:#17131F; --muted:#6E687A; --line:#E6E0D6;
+  --c-craft:#F4502B; --c-ai:#2F62E6; --c-visual:#0E9E72; --c-senior:#D98400;
+  --accent:#F4502B;
+  --shadow:0 12px 34px rgba(23,19,31,.09); --shadow-sm:0 4px 14px rgba(23,19,31,.07);
+  --r:18px;
+  --font-display:"Tajawal",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans Arabic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#110F18; --surface:#1A1824; --surface-2:#231F30; --ink:#F2F0F6; --muted:#9A94A7; --line:#2C2838;
+    --c-craft:#FF6D4C; --c-ai:#6F93FF; --c-visual:#2AC99A; --c-senior:#FFB638;
+    --accent:#FF6D4C;
+    --shadow:0 16px 46px rgba(0,0,0,.5); --shadow-sm:0 6px 18px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#110F18; --surface:#1A1824; --surface-2:#231F30; --ink:#F2F0F6; --muted:#9A94A7; --line:#2C2838;
+  --c-craft:#FF6D4C; --c-ai:#6F93FF; --c-visual:#2AC99A; --c-senior:#FFB638;
+  --accent:#FF6D4C;
+  --shadow:0 16px 46px rgba(0,0,0,.5); --shadow-sm:0 6px 18px rgba(0,0,0,.4);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+html,body{margin:0}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--font-body);
+  line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+.wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+h1,h2,h3{font-family:var(--font-display); line-height:1.15; text-wrap:balance; margin:0}
+p{margin:0}
+a{color:inherit}
+.eyebrow{font-weight:700; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); overflow-wrap:anywhere}
+
+/* Top bar */
+.topbar{position:sticky; top:0; z-index:40; backdrop-filter:blur(12px);
+  background:color-mix(in srgb,var(--bg) 82%, transparent); border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex; align-items:center; justify-content:space-between; height:60px; gap:12px}
+.mark{display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:800}
+.mark .dot{width:26px; height:26px; border-radius:8px; background:
+  conic-gradient(from 210deg,var(--c-craft),var(--c-senior),var(--c-visual),var(--c-ai),var(--c-craft)); box-shadow:var(--shadow-sm)}
+.topbar nav{display:flex; gap:4px}
+.topbar nav a{font-size:.9rem; color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px; font-weight:600; transition:.2s}
+.topbar nav a:hover{color:var(--ink); background:var(--surface-2)}
+@media(max-width:720px){.topbar nav{display:none}}
+
+/* Hero */
+.hero{position:relative; padding:60px 0 34px; overflow:hidden}
+.hero .blob{position:absolute; border-radius:50%; filter:blur(60px); opacity:.5; z-index:0}
+.b1{width:340px;height:340px; background:var(--c-craft); top:-120px; inset-inline-start:-80px; animation:float1 14s ease-in-out infinite}
+.b2{width:300px;height:300px; background:var(--c-ai); top:-60px; inset-inline-end:-60px; animation:float2 17s ease-in-out infinite}
+.b3{width:260px;height:260px; background:var(--c-visual); bottom:-130px; inset-inline-start:30%; opacity:.35; animation:float1 20s ease-in-out infinite}
+@keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(16px,22px)}}
+@keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-20px,18px)}}
+.hero .wrap{position:relative; z-index:1}
+.hero .name{font-family:var(--font-display); font-weight:900; font-size:clamp(1.1rem,3vw,1.5rem); margin-bottom:6px; letter-spacing:.01em}
+.hero h1{font-size:clamp(2rem,6vw,3.7rem); font-weight:900; letter-spacing:-.01em; margin:10px 0 0; overflow-wrap:anywhere}
+.hero h1 .hl{color:var(--accent)}
+.hero .sub{color:var(--muted); font-size:clamp(1rem,2.4vw,1.18rem); max-width:42ch; margin-top:16px}
+.chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+.chip{display:inline-flex; align-items:center; gap:7px; background:var(--surface); border:1px solid var(--line);
+  padding:8px 14px; border-radius:999px; font-size:.86rem; font-weight:600; box-shadow:var(--shadow-sm)}
+.chip b{font-family:var(--font-display); color:var(--accent); font-size:1rem}
+
+/* Section frame */
+section{padding:44px 0}
+.sec-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:24px}
+.sec-head h2{font-size:clamp(1.45rem,3.6vw,2.05rem); font-weight:800}
+.sec-head .n{font-family:var(--font-display); font-weight:800; color:var(--accent); font-size:1rem; opacity:.7}
+.sec-head .note{color:var(--muted); font-size:.9rem; margin-inline-start:auto}
+
+/* Now -> Goal */
+.journey{display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:stretch}
+.jcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:22px; box-shadow:var(--shadow-sm)}
+.jcard .tag{font-weight:700; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+.jcard.now{border-top:4px solid var(--muted)}
+.jcard.goal{border-top:4px solid var(--accent)}
+.jcard h3{font-size:1.2rem; font-weight:800; margin:10px 0 8px}
+.jcard p{color:var(--muted); font-size:.95rem}
+.jarrow{display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-weight:900; font-size:1.7rem; color:var(--accent)}
+@media(max-width:720px){.journey{grid-template-columns:1fr} .jarrow{transform:rotate(90deg); padding:2px 0}}
+
+/* Legend / filters */
+.legend{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px}
+.lg{display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); background:var(--surface);
+  padding:7px 14px; border-radius:999px; font-weight:700; font-size:.86rem; cursor:pointer; transition:.18s; box-shadow:var(--shadow-sm)}
+.lg .sw{width:12px; height:12px; border-radius:4px}
+.lg:hover{transform:translateY(-1px)}
+.lg[aria-pressed="true"]{color:#fff}
+.lg.craft[aria-pressed="true"]{background:var(--c-craft); border-color:var(--c-craft)}
+.lg.ai[aria-pressed="true"]{background:var(--c-ai); border-color:var(--c-ai)}
+.lg.visual[aria-pressed="true"]{background:var(--c-visual); border-color:var(--c-visual)}
+.lg.senior[aria-pressed="true"]{background:var(--c-senior); border-color:var(--c-senior)}
+
+/* Mind map */
+.mm{position:relative}
+.mm .links{position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none}
+.mm-grid{position:relative; z-index:1; display:grid; grid-template-columns:1fr auto 1fr;
+  grid-template-rows:auto auto auto; gap:26px 46px; align-items:center; justify-items:center}
+.hub{grid-column:2; grid-row:2; text-align:center; width:min(240px,66vw);
+  background:var(--ink); color:var(--bg); border-radius:22px; padding:22px 18px; box-shadow:var(--shadow); position:relative}
+.hub::after{content:""; position:absolute; inset:-7px; border-radius:28px; border:2px dashed color-mix(in srgb,var(--accent) 60%,transparent); opacity:.5; animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hub .k{font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; opacity:.7; font-weight:700}
+.hub h3{font-size:1.1rem; font-weight:800; margin-top:6px}
+.cluster{width:100%; max-width:270px; min-width:0}
+.pos-tl{grid-column:1; grid-row:1}
+.pos-tr{grid-column:3; grid-row:1}
+.pos-bl{grid-column:1; grid-row:3}
+.pos-br{grid-column:3; grid-row:3}
+.branch-head{display:flex; align-items:center; justify-content:space-between; gap:8px;
+  font-family:var(--font-display); font-weight:800; color:#fff; padding:9px 14px; border-radius:12px; margin-bottom:10px; box-shadow:var(--shadow-sm)}
+.branch-head .cnt{background:rgba(255,255,255,.25); border-radius:999px; font-size:.78rem; padding:1px 9px}
+.nodes{display:flex; flex-direction:column; gap:8px}
+.node{display:flex; align-items:center; justify-content:space-between; gap:8px; text-align:start;
+  background:var(--surface); border:1px solid var(--line); border-inline-start:4px solid var(--nc,var(--line));
+  border-radius:12px; padding:10px 12px; cursor:pointer; font-family:var(--font-body); color:var(--ink);
+  box-shadow:var(--shadow-sm); transition:transform .16s, box-shadow .16s; width:100%; min-width:0}
+.node:hover{transform:translateX(-3px); box-shadow:var(--shadow)}
+.node .nm{font-weight:700; font-size:.95rem; overflow-wrap:anywhere}
+.node .en{display:block; font-size:.72rem; color:var(--muted); font-weight:500; overflow-wrap:anywhere}
+.node .d{font-size:.72rem; color:var(--muted); white-space:nowrap; font-weight:600}
+.mm[data-focus] .cluster:not(.active){opacity:.28; filter:saturate(.5)}
+.mm[data-focus] .cluster:not(.active) .node{pointer-events:none}
+.mm-hint{text-align:center; color:var(--muted); font-size:.86rem; margin-top:20px}
+.mm-hint b{color:var(--accent)}
+@media(max-width:920px){
+  .mm-grid{display:flex; flex-direction:column; gap:14px}
+  .hub{order:-1; width:min(260px,88vw); margin:0 auto; grid-column:auto; grid-row:auto}
+  .cluster{max-width:none; width:100%}
+  .pos-tl,.pos-tr,.pos-bl,.pos-br{grid-column:auto; grid-row:auto}
+  .mm .links{display:none}
+}
+
+/* AI loop */
+.method{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+.step{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:22px; box-shadow:var(--shadow-sm)}
+.step .num{font-family:var(--font-display); font-weight:900; font-size:2.2rem; color:color-mix(in srgb,var(--accent) 85%,var(--ink)); line-height:1}
+.step h3{font-size:1.06rem; font-weight:800; margin:8px 0 6px}
+.step p{color:var(--muted); font-size:.9rem}
+.step .q{display:block; margin-top:10px; font-size:.85rem; background:var(--surface-2); border-radius:10px; padding:9px 12px; color:var(--ink)}
+@media(max-width:760px){.method{grid-template-columns:1fr}}
+
+/* Timeline */
+.tl{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+.ph{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:20px; box-shadow:var(--shadow-sm); position:relative; overflow:hidden}
+.ph::before{content:""; position:absolute; top:0; inset-inline-start:0; width:100%; height:5px; background:var(--pc,var(--accent))}
+.ph .mo{font-family:var(--font-display); font-weight:800; color:var(--pc,var(--accent)); font-size:.9rem}
+.ph h3{font-size:1.02rem; font-weight:800; margin:6px 0 10px}
+.ph ul{margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:6px}
+.ph li{font-size:.85rem; color:var(--muted); padding-inline-start:16px; position:relative}
+.ph li::before{content:""; position:absolute; inset-inline-start:0; top:.62em; width:7px; height:7px; border-radius:50%; background:var(--pc,var(--accent))}
+@media(max-width:860px){.tl{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.tl{grid-template-columns:1fr}}
+
+/* Learning method lenses */
+.lead{color:var(--muted); max-width:60ch; margin:-8px 0 22px; font-size:.98rem}
+.lenses{display:grid; grid-template-columns:repeat(5,1fr); gap:14px}
+.lens{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:18px; box-shadow:var(--shadow-sm)}
+.lens .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1rem;margin-bottom:10px}
+.lens .en{font-family:var(--font-display); font-weight:800; font-size:1rem}
+.lens .arl{color:var(--muted); font-size:.8rem; font-weight:600; margin-bottom:7px}
+.lens p{font-size:.86rem; color:var(--muted)}
+@media(max-width:900px){.lenses{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.lenses{grid-template-columns:1fr}}
+
+/* Closing */
+.closing{background:var(--ink); color:var(--bg); border-radius:26px; padding:44px 26px; text-align:center; position:relative; overflow:hidden}
+.closing h2{font-size:clamp(1.5rem,4vw,2.3rem); font-weight:900}
+.closing p{color:color-mix(in srgb,var(--bg) 72%,var(--ink)); margin:12px auto 0; max-width:46ch}
+.closing .row{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:20px}
+.closing .pill{border:1px solid color-mix(in srgb,var(--bg) 30%,transparent); border-radius:999px; padding:8px 16px; font-weight:700; font-size:.9rem}
+
+/* Reveal */
+.js .reveal{opacity:0; transform:translateY(18px)}
+.js .reveal.in{opacity:1; transform:none; transition:opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1)}
+footer{color:var(--muted); font-size:.84rem; text-align:center; padding:28px 0 48px}
+
+/* Drawer */
+.backdrop{position:fixed; inset:0; background:rgba(10,8,16,.5); backdrop-filter:blur(3px); opacity:0; pointer-events:none; transition:.25s; z-index:60}
+.backdrop.open{opacity:1; pointer-events:auto}
+.drawer{position:fixed; inset-block:0; inset-inline-start:0; width:min(440px,92vw); background:var(--surface);
+  z-index:70; box-shadow:0 0 60px rgba(0,0,0,.4); transform:translateX(102%); transition:transform .32s cubic-bezier(.2,.8,.2,1);
+  display:flex; flex-direction:column; border-inline-end:1px solid var(--line)}
+.drawer.open{transform:none}
+.drawer .dh{padding:22px 22px 16px; border-bottom:1px solid var(--line)}
+.drawer .gtag{display:inline-flex; align-items:center; gap:7px; font-weight:700; font-size:.78rem; color:#fff; padding:5px 11px; border-radius:999px}
+.drawer h3{font-size:1.35rem; font-weight:900; margin:12px 0 2px}
+.drawer .den{color:var(--muted); font-weight:600; font-size:.9rem}
+.drawer .dbody{padding:10px 22px 26px; overflow:auto}
+.field{padding:15px 0; border-bottom:1px dashed var(--line)}
+.field:last-child{border-bottom:0}
+.field .lbl{display:flex; align-items:center; gap:8px; font-family:var(--font-display); font-weight:800; font-size:.95rem; margin-bottom:5px}
+.field .lbl .ic{width:24px;height:24px; border-radius:7px; display:grid; place-items:center; color:#fff; font-size:.8rem; flex:0 0 auto}
+.field p{color:var(--muted); font-size:.94rem}
+.field.win{background:color-mix(in srgb,var(--accent) 10%,transparent); margin:12px -12px 0; padding:14px 12px; border-radius:12px; border:0}
+.field.win p{color:var(--ink)}
+.dur-badge{display:inline-flex; align-items:center; gap:6px; background:var(--surface-2); border-radius:999px; padding:4px 12px; font-weight:700; font-size:.82rem; margin-top:10px}
+.closebtn{position:absolute; inset-block-start:16px; inset-inline-end:16px; width:38px; height:38px; border-radius:11px;
+  border:1px solid var(--line); background:var(--surface); color:var(--ink); cursor:pointer; font-size:1.1rem; display:grid; place-items:center}
+.closebtn:hover{background:var(--surface-2)}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,transparent); outline-offset:2px; border-radius:6px}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important; transition:none!important}
+  .js .reveal{opacity:1; transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="mark"><span class="dot"></span><span>Hind Esmail</span></div>
+    <nav>
+      <a href="#map">الخريطة</a>
+      <a href="#timeline">التايم‌لاين</a>
+      <a href="#learn">طريقة التعلّم</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <div class="wrap">
+    <div class="name">Hind Esmail</div>
+    <span class="eyebrow">Junior Graphic Designer → Senior / Art Director</span>
+    <h1>رحلتي لـ <span class="hl">Senior / Art Director</span></h1>
+    <div class="chips">
+      <span class="chip"><b>4</b> مجموعات</span>
+      <span class="chip"><b>15</b> سكيل</span>
+      <span class="chip"><b>~15</b> أسبوع</span>
+      <span class="chip"><b>AI</b> في قلب خطتي</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="now" class="reveal">
+    <div class="sec-head"><span class="n">01</span><h2>دلوقتي → هدفي</h2></div>
+    <div class="journey">
+      <div class="jcard now">
+        <span class="tag">دلوقتي</span>
+        <h3>Junior Graphic Designer</h3>
+        <p>أبني أساس قوي في التصميم، وأتعلّم وأطوّر نفسي كل يوم.</p>
+      </div>
+      <div class="jarrow">←</div>
+      <div class="jcard goal">
+        <span class="tag">هدفي</span>
+        <h3>Senior · Art Director</h3>
+        <p>أقود رؤية إبداعية، أتقن أدوات عصر الـ AI، وأبني أنظمة وبراندات كاملة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="map" class="reveal">
+    <div class="sec-head">
+      <span class="n">02</span><h2>خريطة الـ ١٥ سكيل</h2>
+      <span class="note">الضغط على أي مجموعة للتركيز، وأي سكيل لملخّصها</span>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="mm" id="mm">
+      <svg class="links" id="links" preserveAspectRatio="none"></svg>
+      <div class="mm-grid" id="grid"></div>
+    </div>
+    <p class="mm-hint">💡 كل سكيل فيها <b>ملخّص</b> — بالضغط عليها. والـ <b>Quick win</b> والمنهجية الكاملة في قسم <b>طريقة التعلّم</b> تحت.</p>
+  </section>
+
+  <section id="method" class="reveal">
+    <div class="sec-head"><span class="n">03</span><h2>إزاي أتعلّم بالـ AI</h2><span class="note">نفس الحلقة لكل سكيل</span></div>
+    <div class="method">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>أطلب Roadmap</h3>
+        <p>أروح للـ AI وأحدّد هدفي بوضوح.</p>
+        <span class="q">«عايزة أبقى Senior Designer — اعملي roadmap للسكيل ده».</span>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>أحوّلها خطة يومية</h3>
+        <p>أقسّم الخطة لأجزاء صغيرة أعملها كل يوم.</p>
+        <span class="q">«قسّمها خطة يومية، كل يوم جزء + تمرين».</span>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>أنفّذ وآخد Feedback</h3>
+        <p>أعمل الجزء، وأرفعه للـ AI يراجع ويقولي أطوّر إيه.</p>
+        <span class="q">«دي شغلتي — راجعها وقولي أطوّر إيه».</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="reveal">
+    <div class="sec-head"><span class="n">04</span><h2>التايم‌لاين</h2><span class="note">ساعة–ساعتين يوميًا</span></div>
+    <div class="tl">
+      <div class="ph" style="--pc:var(--c-craft)"><div class="mo">أسبوع ١–٤</div><h3>الأساس</h3><ul><li>Design Fundamentals</li><li>Design Tools</li><li>بداية إتقان الـ AI</li></ul></div>
+      <div class="ph" style="--pc:var(--c-ai)"><div class="mo">أسبوع ٥–٨</div><h3>البناء</h3><ul><li>Brand Identity</li><li>AI Mastery (عميق)</li><li>Art Direction</li></ul></div>
+      <div class="ph" style="--pc:var(--c-visual)"><div class="mo">أسبوع ٩–١٢</div><h3>التوسّع</h3><ul><li>Layout & Social</li><li>Motion & Multimedia</li><li>AI Workflow · UX/UI</li></ul></div>
+      <div class="ph" style="--pc:var(--c-senior)"><div class="mo">أسبوع ١٣–١٥</div><h3>السينيور</h3><ul><li>Presentation · Communication</li><li>Creative Direction · Business</li><li>Systems · 3D</li></ul></div>
+    </div>
+  </section>
+
+  <section id="learn" class="reveal">
+    <div class="sec-head"><span class="n">05</span><h2>طريقة التعلّم · Learning Method</h2></div>
+    <p class="lead">دي الخمس عدسات اللي أطبّقها على <b>أي سكيل</b> في الخريطة عشان أتعلّمها صح وبسرعة — بدل ما أكرّرها جوّا كل سكيل.</p>
+    <div class="lenses" id="lenses"></div>
+  </section>
+
+  <section class="reveal">
+    <div class="closing">
+      <h2>ديزاينر عصر الـ AI</h2>
+      <p>أصمّم بحِرفة، أنفّذ بالـ AI، وأقود الرؤية.</p>
+      <div class="row">
+        <span class="pill">🎨 Craft</span>
+        <span class="pill">🤖 AI</span>
+        <span class="pill">👁️ Vision</span>
+        <span class="pill">👑 Leadership</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>Hind Esmail · خريطة طريق تفاعلية · الضغط على أي سكيل يفتح ملخّصها</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dk-name">
+  <button class="closebtn" id="closebtn" aria-label="إغلاق">✕</button>
+  <div class="dh">
+    <span class="gtag" id="dk-group"></span>
+    <h3 id="dk-name"></h3>
+    <span class="den" id="dk-en"></span>
+    <div><span class="dur-badge" id="dk-dur"></span></div>
+  </div>
+  <div class="dbody" id="dk-body"></div>
+</aside>
+
+<script>
+const GROUPS={
+  craft :{ar:'أساس الحِرفة',   v:'--c-craft'},
+  ai    :{ar:'الـ AI',         v:'--c-ai'},
+  visual:{ar:'التفكير البصري', v:'--c-visual'},
+  senior:{ar:'Senior / AD',    v:'--c-senior'}
+};
+const SKILLS=[
+ {g:'craft', ar:'أساسيات التصميم', en:'Design Fundamentals', dur:'١٠ أيام',
+  sum:'أتقن أسس التكوين والـ hierarchy والـ grid والـ typography واللون — ركيزة أي تصميم ناجح.',
+  win:'أطبّق: آخد تصميم وحش وأعيد تصميمه، والـ AI يقارن «قبل/بعد» ويقولي اتحسّن فين.'},
+ {g:'craft', ar:'الهوية والأنظمة', en:'Brand Identity & Systems', dur:'١٠ أيام',
+  sum:'أبني هوية كاملة من استراتيجية: لوجو، عناصر، guidelines ونظام يتوسّع.',
+  win:'أطبّق: أعمل mini-brand كامل في يوم، والـ AI يراجع التناسق ويدّي feedback «قبل/بعد».'},
+ {g:'craft', ar:'أدوات التصميم', en:'Design Tools', dur:'٧ أيام',
+  sum:'أتقن Figma وIllustrator وPhotoshop بسرعة ونضافة على بروجيكت حقيقي.',
+  win:'أطبّق: أعمل component بـ variants يغيّر البراند بكليك، والـ AI يراجع النضافة والتنظيم.'},
+
+ {g:'ai', ar:'إتقان الـ AI', en:'AI Mastery', dur:'١٠ أيام',
+  sum:'أفهم إزاي الـ AI بيشتغل وأتقن البرومبت والتوليد والتحكّم والـ RAG عشان أطلّع شغل on-brand من أول مرة.',
+  win:'أطبّق: أبني prompt library من ١٠ برومبت، والـ AI يقارن النتايج ويساعدني أثبّت الستايل.'},
+ {g:'ai', ar:'أتمتة الـ AI', en:'AI Workflow & Automation', dur:'٧ أيام',
+  sum:'أعمل أتمتة للشغل المتكرر بربط الأدوات (Figma + AI + Make) وأوفّر وقت كبير.',
+  win:'أطبّق: أعمل automation يطلّع ١٠ مقاسات من تصميم واحد، والـ AI يراجع كل مقاس.'},
+ {g:'ai', ar:'الـ 3D والتقنيات الحديثة', en:'3D & Emerging', dur:'٧ أيام',
+  sum:'أتعلّم الـ 3D في Spline وأدوات الـ AI الحديثة لشغل براندينج أحدث.',
+  win:'أطبّق: أعمل 3D لوجو متحرك في Spline، والـ AI يقترح تحسينات ويقارن النسخ.'},
+
+ {g:'visual', ar:'الاتجاه الفني', en:'Art Direction & Storytelling', dur:'٧ أيام',
+  sum:'أقود الرؤية والاتجاه الفني: moodboards، concepts، وقصة بصرية متماسكة عبر الحملة.',
+  win:'أطبّق: أعمل concept board لحملة في ساعة، وأطلب من الـ AI يقيّمه ويطوّر الفكرة.'},
+ {g:'visual', ar:'تصميم السوشال والماركتنج', en:'Layout for Social & Marketing', dur:'٥ أيام',
+  sum:'أصمّم سوشال وإعلانات تحقّق هدف (clicks/sales) مش شكل حلو بس.',
+  win:'أطبّق: أعمل carousel template، والـ AI يراجع الـ CTA والوضوح ويدّي feedback.'},
+ {g:'visual', ar:'الموشن والملتيميديا', en:'Motion & Multimedia', dur:'١٠ أيام',
+  sum:'أتعلّم الموشن والـ AI video للريلز (Runway/Kling) عشان أبقى Multimedia Designer.',
+  win:'أطبّق: أعمل Reel بالـ AI video في يوم، والـ AI يحسّن اللقطات ويقارن «قبل/بعد».'},
+ {g:'visual', ar:'UX/UI وتفكير المنتج', en:'UX/UI & Product Thinking', dur:'١٠ أيام',
+  sum:'أفكّر في المنتج والمستخدم: user flows، wireframes وusability — مش الشكل بس.',
+  win:'أطبّق: أعمل redesign لشاشة app، والـ AI يراجع الـ usability ويقولي أطوّر إيه.'},
+
+ {g:'senior', ar:'العرض والإقناع', en:'Presentation & Pitching', dur:'٥ أيام',
+  sum:'أعرض شغلي كـ story وأبيع الفكرة بالـ rationale الصح.',
+  win:'أطبّق: أحوّل بروجيكت قديم لـ case study، والـ AI يراجع الـ story والـ rationale.'},
+ {g:'senior', ar:'التواصل مع العملاء', en:'Client Communication', dur:'٧ أيام',
+  sum:'أدير العميل والتوقعات والـ revisions باحترافية — نص الترقّي تواصل.',
+  win:'أطبّق: أجهّز email templates (onboarding/revision/delivery)، والـ AI يحسّن الصياغة والنبرة.'},
+ {g:'senior', ar:'القيادة الإبداعية', en:'Creative Direction / Leadership', dur:'٧ أيام',
+  sum:'أتنقّل من تنفيذ لقيادة: رؤية، feedback منظّم وإدارة فريق واتخاذ قرار.',
+  win:'أطبّق: أعمل critique منظّم لشغل، والـ AI يقارن تقييمي ويضيف نقط فاتتني.'},
+ {g:'senior', ar:'البيزنس والتسعير', en:'Brief & Business', dur:'٧ أيام',
+  sum:'أفهم البيزنس ورا التصميم، أسعّر صح وأحمي وقتي.',
+  win:'أطبّق: أجهّز brief template + price list، والـ AI يراجعهم ويقترح تحسينات.'},
+ {g:'senior', ar:'تفكير الأنظمة', en:'Systems Thinking / Design Ops', dur:'٥ أيام',
+  sum:'أفكّر بالأنظمة وأنظّم إنتاجي عشان يتوسّع بسهولة.',
+  win:'أطبّق: أعمل نظام naming وفولدرات، والـ AI يراجع التنظيم ويقترح أفضل بنية.'}
+];
+
+const grid=document.getElementById('grid');
+const pos={craft:'pos-tl',ai:'pos-tr',visual:'pos-bl',senior:'pos-br'};
+const order=['craft','ai','visual','senior'];
+
+const hub=document.createElement('div');
+hub.className='hub'; hub.id='hub';
+hub.innerHTML='<div class="k">هدفي</div><h3>Senior Brand &amp; Visual Designer</h3>';
+grid.appendChild(hub);
+
+const clusters={};
+order.forEach(g=>{
+  const list=SKILLS.filter(s=>s.g===g);
+  const cl=document.createElement('div');
+  cl.className='cluster '+pos[g]; cl.dataset.g=g; clusters[g]=cl;
+  const head=document.createElement('div');
+  head.className='branch-head'; head.style.background='var('+GROUPS[g].v+')';
+  head.innerHTML='<span>'+GROUPS[g].ar+'</span><span class="cnt">'+list.length+'</span>';
+  cl.appendChild(head);
+  const nodes=document.createElement('div'); nodes.className='nodes';
+  list.forEach(s=>{
+    const b=document.createElement('button');
+    b.className='node'; b.style.setProperty('--nc','var('+GROUPS[g].v+')');
+    b.innerHTML='<span class="nm">'+s.ar+'<span class="en">'+s.en+'</span></span><span class="d">'+s.dur+'</span>';
+    b.addEventListener('click',()=>openDrawer(s));
+    nodes.appendChild(b);
+  });
+  cl.appendChild(nodes);
+  grid.appendChild(cl);
+});
+
+/* legend / focus */
+const legend=document.getElementById('legend');
+const mm=document.getElementById('mm');
+let focus=null;
+order.forEach(g=>{
+  const btn=document.createElement('button');
+  btn.className='lg '+g; btn.setAttribute('aria-pressed','false');
+  btn.innerHTML='<span class="sw" style="background:var('+GROUPS[g].v+')"></span>'+GROUPS[g].ar;
+  btn.addEventListener('click',()=>{
+    focus=(focus===g)?null:g;
+    legend.querySelectorAll('.lg').forEach(x=>x.setAttribute('aria-pressed','false'));
+    Object.values(clusters).forEach(c=>c.classList.remove('active'));
+    if(focus){ btn.setAttribute('aria-pressed','true'); mm.dataset.focus='1'; clusters[focus].classList.add('active'); }
+    else{ delete mm.dataset.focus; }
+    requestAnimationFrame(drawLinks);
+  });
+  legend.appendChild(btn);
+});
+
+/* connectors */
+const svg=document.getElementById('links');
+function curve(x1,y1,x2,y2){const mx=(x1+x2)/2;return `M${x1},${y1} C ${mx},${y1} ${mx},${y2} ${x2},${y2}`;}
+function drawLinks(){
+  if(getComputedStyle(svg).display==='none'){return;}
+  const box=mm.getBoundingClientRect();
+  svg.setAttribute('viewBox',`0 0 ${box.width} ${box.height}`);
+  svg.setAttribute('width',box.width); svg.setAttribute('height',box.height);
+  const h=hub.getBoundingClientRect();
+  const hx=h.left+h.width/2-box.left, hy=h.top+h.height/2-box.top;
+  let out='';
+  order.forEach(g=>{
+    const cl=clusters[g]; const head=cl.querySelector('.branch-head').getBoundingClientRect();
+    const bx=head.left+head.width/2-box.left, by=head.top+head.height/2-box.top;
+    const dim=(focus&&focus!==g)?.12:.9;
+    out+=`<path d="${curve(hx,hy,bx,by)}" fill="none" stroke="var(${GROUPS[g].v})" stroke-width="2.5" stroke-linecap="round" opacity="${dim}"/>`;
+  });
+  svg.innerHTML=out;
+}
+let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(drawLinks,120)});
+addEventListener('load',drawLinks);
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(()=>setTimeout(drawLinks,50));}
+setTimeout(drawLinks,300);
+
+/* lenses */
+const LENSES=[
+ {en:'What',ar:'إيه أذاكر',ic:'◆',v:'--c-craft',t:'أحدّد الفروع الأساسية للسكيل الأول قبل ما أبدأ.'},
+ {en:'How',ar:'إزاي أتعلّم',ic:'↻',v:'--c-ai',t:'أتعلّم بالممارسة على بروجيكت حقيقي، والـ AI يشرح ويراجع شغلي.'},
+ {en:'Where',ar:'منين (مصادر)',ic:'◉',v:'--c-visual',t:'أختار مصدر موثوق واحد لكل سكيل (كتاب/كورس/قناة) من غير تشتيت.'},
+ {en:'How long',ar:'قد إيه',ic:'⏱',v:'--c-senior',t:'أذاكر في sprint من ٥–١٠ أيام، جزء صغير كل يوم.'},
+ {en:'Quick win',ar:'نتيجة سريعة',ic:'⚡',v:'--accent',t:'أطلّع نتيجة واحدة سريعة أشوفها بعيني. مثال: أطبّق وأعيد تصميم حاجة وحشة، والـ AI يقارن «قبل/بعد» ويقولي اتحسّنت فين.'}
+];
+const lensWrap=document.getElementById('lenses');
+LENSES.forEach(l=>{
+  const d=document.createElement('div'); d.className='lens';
+  d.innerHTML='<div class="ic" style="background:var('+l.v+')">'+l.ic+'</div>'+
+    '<div class="en">'+l.en+'</div><div class="arl">'+l.ar+'</div><p>'+l.t+'</p>';
+  lensWrap.appendChild(d);
+});
+
+/* drawer */
+const drawer=document.getElementById('drawer');
+const backdrop=document.getElementById('backdrop');
+let lastFocusEl=null;
+function openDrawer(s){
+  lastFocusEl=document.activeElement;
+  const col='var('+GROUPS[s.g].v+')';
+  const gt=document.getElementById('dk-group');
+  gt.textContent=GROUPS[s.g].ar; gt.style.background=col;
+  document.getElementById('dk-name').textContent=s.ar;
+  document.getElementById('dk-en').textContent=s.en;
+  document.getElementById('dk-dur').innerHTML='⏱ '+s.dur;
+  document.getElementById('dk-body').innerHTML=
+    '<div class="field"><div class="lbl"><span class="ic" style="background:'+col+'">◆</span>الملخّص</div><p>'+s.sum+'</p></div>';
+  backdrop.classList.add('open'); drawer.classList.add('open');
+  document.getElementById('closebtn').focus();
+}
+function closeDrawer(){backdrop.classList.remove('open');drawer.classList.remove('open'); if(lastFocusEl)lastFocusEl.focus();}
+document.getElementById('closebtn').addEventListener('click',closeDrawer);
+backdrop.addEventListener('click',closeDrawer);
+addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+
+/* reveal */
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* smooth anchor */
+document.querySelectorAll('.topbar nav a').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href'); if(id&&id.startsWith('#')){const t=document.querySelector(id); if(t){e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'});}}
+}));
+</script>
+</body>
+</html>

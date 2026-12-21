@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خطة المسار المهني — شريف مدحت هجرس</title>
+
+  <!-- Google Fonts: IBM Plex Sans Arabic & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       DESIGN TOKENS: APPLE LIQUID GLASS
+       DARK DEFAULT: "Obsidian Aurora" (Deep Velvet + Electric Prism)
+       LIGHT TOGGLE: "Crystal Prism"
+       ============================================================ */
+    :root,
+    html[data-theme="dark"] {
+      --bg-base: #04060e;
+      --bg-mid: #080d1d;
+      --bg-deep: #0f0a1f;
+      --orb-sky: rgba(56, 189, 248, 0.36);
+      --orb-coral: rgba(251, 113, 133, 0.24);
+      --orb-mint: rgba(45, 212, 191, 0.24);
+      --orb-iris: rgba(139, 92, 246, 0.34);
+
+      /* Primary: Luminous Aurora Cyan */
+      --accent: #38bdf8;
+      --accent-bright: #7dd3fc;
+      --accent-deep: #6366f1;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --accent-border: rgba(125, 211, 252, 0.42);
+      --accent-glow: rgba(99, 102, 241, 0.34);
+
+      /* Secondary Warm Spark: Sunset Coral / Amber */
+      --warm: #fb923c;
+      --warm-bright: #fdba74;
+      --warm-deep: #f43f5e;
+      --warm-soft: rgba(251, 146, 60, 0.14);
+      --warm-border: rgba(251, 146, 60, 0.46);
+      --warm-glow: rgba(251, 113, 133, 0.32);
+
+      /* Fresh Secondary: Aurora Mint */
+      --sage: #2dd4bf;
+      --sage-bright: #5eead4;
+      --sage-soft: rgba(45, 212, 191, 0.13);
+      --sage-border: rgba(45, 212, 191, 0.40);
+
+      /* Violet Prism Support */
+      --prism: #a78bfa;
+
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #8b9bb4;
+
+      /* True Apple Dark Liquid Glass (High-saturation optical refraction) */
+      --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.095) 0%, rgba(167, 139, 250, 0.03) 50%, rgba(255, 255, 255, 0.025) 100%);
+      --glass-bg-strong: linear-gradient(145deg, rgba(255, 255, 255, 0.155) 0%, rgba(56, 189, 248, 0.06) 100%);
+      --glass-bg-brass: linear-gradient(140deg, rgba(56, 189, 248, 0.16) 0%, rgba(139, 92, 246, 0.12) 56%, rgba(251, 113, 133, 0.09) 100%);
+      --glass-bg-sage: linear-gradient(145deg, rgba(45, 212, 191, 0.15) 0%, rgba(56, 189, 248, 0.05) 60%, rgba(255, 255, 255, 0.03) 100%);
+      --glass-blur: blur(30px) saturate(200%) brightness(1.08);
+      --glass-border-color: rgba(255, 255, 255, 0.17);
+      --glass-shadow:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.28),
+        inset 1px 0 0 rgba(125, 211, 252, 0.14),
+        inset 0 -1px 0.5px rgba(0, 0, 0, 0.36),
+        0 22px 54px rgba(2, 4, 14, 0.62),
+        0 4px 16px rgba(2, 4, 14, 0.36);
+      --glass-brass-shadow:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.36),
+        inset 1px 0 0 rgba(167, 139, 250, 0.24),
+        inset 0 -1px 0.5px rgba(251, 113, 133, 0.16),
+        0 20px 52px rgba(76, 29, 149, 0.30),
+        0 6px 24px rgba(14, 165, 233, 0.20);
+
+      --surface-sheen: rgba(167, 139, 250, 0.09);
+      --cursor-spot: rgba(56, 189, 248, 0.14);
+      --cursor-spot-warm: rgba(139, 92, 246, 0.10);
+      --grid-dot: rgba(167, 139, 250, 0.19);
+      --grain-blend: overlay;
+      --grain-opacity: 0.026;
+
+      --inner-well: rgba(6, 10, 24, 0.48);
+      --inner-well-border: rgba(255, 255, 255, 0.10);
+      --badge-bg: rgba(12, 18, 38, 0.92);
+      --node-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.11), rgba(12, 18, 38, 0.72));
+      --modal-backdrop: rgba(4, 6, 14, 0.76);
+    }
+
+    html[data-theme="light"] {
+      --bg-base: #eef4ff;
+      --bg-mid: #f7f9ff;
+      --bg-deep: #fdf3f8;
+      --orb-sky: rgba(56, 189, 248, 0.30);
+      --orb-coral: rgba(251, 113, 133, 0.20);
+      --orb-mint: rgba(45, 212, 191, 0.22);
+      --orb-iris: rgba(139, 92, 246, 0.22);
+
+      --accent: #0284c7;
+      --accent-bright: #4f46e5;
+      --accent-deep: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.10);
+      --accent-border: rgba(99, 102, 241, 0.34);
+      --accent-glow: rgba(99, 102, 241, 0.20);
+
+      --warm: #f97316;
+      --warm-bright: #fb923c;
+      --warm-deep: #e11d48;
+      --warm-soft: rgba(249, 115, 22, 0.10);
+      --warm-border: rgba(249, 115, 22, 0.36);
+      --warm-glow: rgba(249, 115, 22, 0.24);
+
+      --sage: #0d9488;
+      --sage-bright: #14b8a6;
+      --sage-soft: rgba(20, 184, 166, 0.11);
+      --sage-border: rgba(20, 184, 166, 0.36);
+
+      --prism: #7c3aed;
+
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.46) 100%);
+      --glass-bg-strong: linear-gradient(145deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.64) 100%);
+      --glass-bg-brass: linear-gradient(145deg, rgba(255, 255, 255, 0.76) 0%, rgba(224, 231, 255, 0.56) 55%, rgba(255, 228, 230, 0.42) 100%);
+      --glass-bg-sage: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(204, 251, 241, 0.48) 100%);
+      --glass-blur: blur(28px) saturate(185%) brightness(1.03);
+      --glass-border-color: rgba(255, 255, 255, 0.88);
+      --glass-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.96),
+        inset 1px 0 0 rgba(255, 255, 255, 0.72),
+        inset 0 -1px 0 rgba(30, 41, 59, 0.05),
+        0 12px 36px rgba(30, 41, 59, 0.08),
+        0 3px 10px rgba(30, 41, 59, 0.04);
+      --glass-brass-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.96),
+        inset 1px 0 0 rgba(99, 102, 241, 0.16),
+        0 16px 40px rgba(99, 102, 241, 0.14);
+
+      --surface-sheen: rgba(255, 255, 255, 0.42);
+      --cursor-spot: rgba(99, 102, 241, 0.11);
+      --cursor-spot-warm: rgba(251, 113, 133, 0.07);
+      --grid-dot: rgba(99, 102, 241, 0.14);
+      --grain-blend: soft-light;
+      --grain-opacity: 0.02;
+
+      --inner-well: rgba(255, 255, 255, 0.50);
+      --inner-well-border: rgba(99, 102, 241, 0.14);
+      --badge-bg: rgba(255, 255, 255, 0.92);
+      --node-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.80), rgba(238, 242, 255, 0.58));
+      --modal-backdrop: rgba(238, 244, 255, 0.70);
+    }
+
+    :root {
+      --font-ar: "IBM Plex Sans Arabic", "Inter", system-ui, -apple-system, sans-serif;
+      --font-en: "Inter", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+      --r-sm: 14px;
+      --r-md: 20px;
+      --r-lg: 26px;
+      --r-pill: 999px;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-smooth: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      --mx: 50%;
+      --my: 50%;
+      --cm-x: 50%;
+      --cm-y: 50%;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-ar);
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.45s var(--ease-editorial), color 0.35s var(--ease-editorial);
+    }
+
+    .en {
+      font-family: var(--font-en);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* Atmospheric Background */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 75% 55% at 85% 10%, rgba(56, 189, 248, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 70% 60% at 15% 88%, rgba(139, 92, 246, 0.14) 0%, transparent 62%),
+        linear-gradient(135deg, var(--bg-base) 0%, var(--bg-mid) 50%, var(--bg-deep) 100%);
+      transition: background 0.45s var(--ease-editorial);
+    }
+    .bg-stage::after {
+      content: "";
+      position: absolute;
+      inset: -15%;
+      background:
+        conic-gradient(from 180deg at 52% 48%,
+          rgba(56, 189, 248, 0.08) 0deg,
+          rgba(139, 92, 246, 0.10) 115deg,
+          rgba(251, 113, 133, 0.07) 210deg,
+          rgba(45, 212, 191, 0.08) 295deg,
+          rgba(56, 189, 248, 0.08) 360deg);
+      filter: blur(80px);
+      opacity: 0.78;
+      animation: auroraSweep 42s linear infinite;
+      pointer-events: none;
+    }
+    html[data-theme="light"] .bg-stage::after { opacity: 0.45; }
+    @keyframes auroraSweep { from { transform: rotate(0deg) scale(1.06); } to { transform: rotate(360deg) scale(1.06); } }
+    .orb { position: absolute; border-radius: 50%; filter: blur(86px); will-change: transform; transition: background 0.45s var(--ease-editorial); }
+    .orb-1 { width: 48vw; height: 48vw; max-width: 680px; max-height: 680px; top: -16%; right: -10%; background: radial-gradient(circle, var(--orb-sky) 0%, transparent 68%); animation: driftA 28s ease-in-out infinite alternate; }
+    .orb-2 { width: 44vw; height: 44vw; max-width: 620px; max-height: 620px; bottom: -16%; left: -8%; background: radial-gradient(circle, var(--orb-coral) 0%, transparent 70%); animation: driftB 32s ease-in-out infinite alternate; }
+    .orb-3 { width: 46vw; height: 46vw; max-width: 660px; max-height: 660px; top: 22%; left: 28%; background: radial-gradient(circle, var(--orb-mint) 0%, var(--orb-iris) 55%, transparent 76%); animation: driftC 36s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-4vw, 3vh, 0) scale(1.07); } }
+    @keyframes driftB { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(3.5vw, -3vh, 0) scale(1.06); } }
+    @keyframes driftC { from { transform: translate3d(-2vw, 2vh, 0) scale(0.96); } to { transform: translate3d(2.5vw, -2vh, 0) scale(1.05); } }
+    .cursor-spotlight { position: fixed; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(520px circle at var(--cm-x) var(--cm-y), var(--cursor-spot) 0%, var(--cursor-spot-warm) 35%, transparent 68%); will-change: background; }
+    .bg-grid { position: fixed; inset: -28px; z-index: 2; pointer-events: none; opacity: 0.42; background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px); background-size: 28px 28px; mask-image: radial-gradient(circle at 50% 50%, rgba(0,0,0,0.9) 18%, rgba(0,0,0,0.14) 100%); -webkit-mask-image: radial-gradient(circle at 50% 50%, rgba(0,0,0,0.9) 18%, rgba(0,0,0,0.14) 100%); animation: gridDrift 26s linear infinite; }
+    @keyframes gridDrift { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(28px, 28px, 0); } }
+    .film-grain { position: fixed; inset: 0; z-index: 3; pointer-events: none; opacity: var(--grain-opacity); mix-blend-mode: var(--grain-blend); background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E"); background-size: 180px 180px; }
+
+    /* Authentic Apple Liquid Glass */
+    .glass, .glass-card, .glass-pill, .glass-brass, .glass-sage {
+      position: relative;
+      background: var(--glass-bg);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--glass-border-color);
+      box-shadow: var(--glass-shadow);
+      transition: background 0.35s var(--ease-editorial), border-color 0.28s var(--ease-editorial), box-shadow 0.32s var(--ease-editorial), transform 0.28s var(--ease-editorial), opacity 0.28s var(--ease-editorial);
+    }
+    .glass, .glass-card { border-radius: var(--r-md); }
+    .glass-pill { border-radius: var(--r-pill); }
+    .glass-brass { border-radius: var(--r-md); background: var(--glass-bg-brass); border-color: var(--accent-border); box-shadow: var(--glass-brass-shadow); }
+    .glass-sage { border-radius: var(--r-md); background: var(--glass-bg-sage); border-color: var(--sage-border); }
+    .glass-card::before, .glass-pill::before, .glass-brass::before, .glass-sage::before {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+      background: radial-gradient(280px circle at var(--mx) var(--my), rgba(255,255,255,0.78), rgba(167,139,250,0.55) 32%, rgba(56,189,248,0.35) 56%, transparent 72%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; pointer-events: none; transition: opacity 0.28s ease;
+    }
+    .glass-card::after, .glass-brass::after, .glass-sage::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit;
+      background: radial-gradient(320px circle at var(--mx) var(--my), var(--surface-sheen), transparent 65%);
+      opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+    }
+    .glass-card:hover::before, .glass-pill:hover::before, .glass-brass:hover::before, .glass-sage:hover::before,
+    .glass-card:hover::after, .glass-brass:hover::after, .glass-sage:hover::after { opacity: 1; }
+
+    /* Top bar, Stage, Bottom Dock, Slides 1-7, Modal, Responsive */
+    .progress-track { position: fixed; top: 0; left: 0; right: 0; height: 3px; background: rgba(255,255,255,0.06); z-index: 60; }
+    .progress-fill { height: 100%; width: 14.285%; background: linear-gradient(90deg, var(--sage), var(--accent), var(--prism), var(--warm)); box-shadow: 0 0 16px rgba(139,92,246,0.50); transition: width 0.4s var(--ease-editorial); }
+    .deck { position: relative; z-index: 4; width: 100%; height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+    .deck.is-focus .top-bar { opacity: 0.72; }
+    .deck.is-focus .top-bar:hover { opacity: 1; }
+    .deck.is-focus .slide { padding-top: 4px; padding-bottom: 6px; }
+    .top-bar { position: relative; z-index: 30; height: 60px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 28px; flex-shrink: 0; gap: 12px; transition: opacity 0.25s ease; }
+    .top-right { display: flex; align-items: center; justify-content: flex-start; }
+    .top-center { display: flex; align-items: center; justify-content: center; }
+    .top-left { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+    .time-pill { display: inline-flex; align-items: center; gap: 7px; padding: 7px 15px; font-size: 0.78rem; font-weight: 500; color: var(--text-secondary); white-space: nowrap; }
+    .time-pill svg { width: 15px; height: 15px; stroke: var(--accent-bright); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    .counter-pill { display: inline-flex; align-items: center; padding: 7px 16px; font-size: 0.78rem; font-weight: 600; font-family: var(--font-en); color: var(--text-secondary); direction: ltr; letter-spacing: 0.05em; }
+    .ctrl-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 14px; color: var(--text-primary); font-family: var(--font-ar); font-size: 0.79rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .ctrl-btn:hover { background: var(--glass-bg-strong); border-color: var(--accent-border); transform: translateY(-1px); }
+    .ctrl-btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    .theme-toggle { width: 34px; height: 34px; padding: 0; flex-shrink: 0; }
+    html[data-theme="dark"] .icon-moon { display: none; }
+    html[data-theme="light"] .icon-sun { display: none; }
+
+    .stage { position: relative; flex: 1; width: 100%; overflow: hidden; }
+    .slide { position: absolute; inset: 0; padding: 8px 28px 12px; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.3s ease, visibility 0.3s ease; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--accent-border) transparent; }
+    .slide.active { opacity: 1; visibility: visible; pointer-events: auto; }
+    .slide-inner { width: 100%; max-width: 1280px; display: flex; flex-direction: column; gap: 15px; }
+    .slide .reveal { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.985); filter: blur(6px); transition: opacity 0.56s var(--ease-editorial), transform 0.58s var(--ease-editorial), filter 0.56s var(--ease-editorial); transition-delay: var(--d, 0ms); }
+    .slide.active .reveal { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+    .head-block { display: flex; flex-direction: column; gap: 3px; }
+    .slide-headline { font-size: clamp(1.5rem, 2.35vw, 2.04rem); font-weight: 700; line-height: 1.25; color: var(--text-primary); }
+    .slide-headline .accent { color: var(--accent-bright); }
+    .slide-sub { font-size: 0.86rem; color: var(--text-secondary); line-height: 1.48; }
+
+    .bottom-nav-wrap { height: 60px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; position: relative; z-index: 30; }
+    .bottom-nav { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 6px 12px; transition: opacity 0.25s ease; }
+    .deck.is-cover .bottom-nav { opacity: 0.80; }
+    .deck.is-cover .bottom-nav:hover { opacity: 1; }
+    .nav-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: var(--r-pill); border: 1px solid var(--inner-well-border); background: var(--inner-well); color: var(--text-primary); font-family: var(--font-ar); font-size: 0.81rem; font-weight: 600; cursor: pointer; transition: var(--ease-smooth); }
+    .nav-btn:hover:not(:disabled) { background: var(--accent-soft); border-color: var(--accent-border); }
+    .nav-btn:disabled { opacity: 0.30; cursor: not-allowed; }
+    .nav-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .dots { display: flex; align-items: center; gap: 7px; padding: 0 6px; }
+    .dot { width: 8px; height: 8px; border-radius: var(--r-pill); border: none; background: var(--text-muted); opacity: 0.42; cursor: pointer; transition: width 0.3s var(--ease-editorial), background 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease; }
+    .dot:hover { opacity: 0.8; }
+    .dot.active { width: 28px; opacity: 1; background: linear-gradient(90deg, var(--accent), var(--prism), var(--warm)); box-shadow: 0 0 14px rgba(139,92,246,0.48); }
+
+    /* Slide 1 */
+    .cover-grid { width: 100%; max-width: 1200px; min-height: 62vh; display: grid; grid-template-columns: 1.08fr 0.92fr; align-items: center; gap: 44px; }
+    .cover-right { display: flex; flex-direction: column; align-items: flex-start; text-align: right; gap: 18px; }
+    .cover-title { font-size: clamp(2.85rem, 5.4vw, 4.65rem); font-weight: 700; line-height: 1.15; color: var(--text-primary); }
+    .cover-title .accent { background: linear-gradient(125deg, #7dd3fc 0%, #c084fc 48%, #fb923c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 6px 26px rgba(139,92,246,0.28)); }
+    html[data-theme="light"] .cover-title .accent { background: linear-gradient(125deg, #0284c7 0%, #7c3aed 50%, #ea580c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: none; }
+    .cover-divider { width: 100%; max-width: 440px; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-border), var(--glass-border-color)); }
+    .author-block { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+    .author-name { font-size: clamp(1.25rem, 1.9vw, 1.54rem); font-weight: 700; color: var(--text-primary); }
+    .author-role { font-family: var(--font-en); font-size: clamp(0.84rem, 1.1vw, 0.96rem); font-weight: 500; color: var(--text-secondary); direction: ltr; text-align: right; line-height: 1.5; }
+    .primary-btn { margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; padding: 13px 34px; border-radius: var(--r-pill); border: 1px solid rgba(255,255,255,0.34); background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 52%, #a855f7 100%); color: #fff; font-family: var(--font-ar); font-size: 0.98rem; font-weight: 700; cursor: pointer; box-shadow: inset 0 1px 0.5px rgba(255,255,255,0.52), 0 14px 36px rgba(99,102,241,0.42), 0 4px 16px rgba(14,165,233,0.24); transition: var(--ease-smooth); }
+    .primary-btn:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.72); box-shadow: inset 0 1px 0.5px rgba(255,255,255,0.72), 0 18px 46px rgba(139,92,246,0.52), 0 6px 20px rgba(56,189,248,0.34); }
+    .primary-btn svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .cover-left { display: flex; align-items: center; justify-content: center; min-height: 340px; }
+    .art-stage { width: min(410px, 100%); aspect-ratio: 1 / 1; perspective: 900px; }
+    .art-svg { width: 100%; height: 100%; overflow: visible; }
+    .parallax-layer { transform-origin: 220px 220px; will-change: transform; }
+    .spin-slow { transform-origin: 220px 220px; animation: spinSlow 48s linear infinite; }
+    .spin-rev { transform-origin: 220px 220px; animation: spinRev 64s linear infinite; }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    .node-breathe { animation: nodeBreathe 4s ease-in-out infinite; }
+    @keyframes nodeBreathe { 0%, 100% { opacity: 0.58; } 50% { opacity: 1; } }
+
+    /* Slide 2 */
+    .flow3-grid { display: grid; grid-template-columns: 1fr 54px 1fr 54px 1fr; align-items: stretch; gap: 6px; }
+    .flow3-box { padding: 22px 20px; display: flex; flex-direction: column; gap: 16px; }
+    .flow3-box:hover { transform: translateY(-2px); }
+    .flow3-head { display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--inner-well-border); }
+    .flow3-box.is-target .flow3-head { border-bottom-color: var(--accent-border); }
+    .flow3-head h3 { font-size: 1.06rem; font-weight: 700; color: var(--text-primary); }
+    .icon-sq { width: 34px; height: 34px; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--accent-border); display: flex; align-items: center; justify-content: center; color: var(--accent-bright); flex-shrink: 0; }
+    .flow3-box.is-middle .icon-sq { background: var(--sage-soft); border-color: var(--sage-border); color: var(--sage); }
+    .flow3-box.is-target .flow3-head .icon-sq { background: linear-gradient(135deg, var(--accent), var(--prism)); border-color: rgba(255,255,255,0.38); color: #fff; box-shadow: 0 0 18px rgba(139,92,246,0.42); }
+    .icon-sq svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .flow3-list { list-style: none; display: flex; flex-direction: column; gap: 11px; flex: 1; justify-content: center; }
+    .flow3-item { display: flex; align-items: center; gap: 11px; padding: 13px 13px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px solid var(--inner-well-border); font-size: 0.87rem; color: var(--text-primary); line-height: 1.5; }
+    .flow3-item .icon-sq { width: 30px; height: 30px; border-radius: 8px; }
+    .flow3-item .icon-sq svg { width: 15px; height: 15px; }
+    .target-body { display: flex; flex-direction: column; justify-content: center; gap: 16px; flex: 1; }
+    .target-role-card { padding: 20px 18px; border-radius: var(--r-sm); background: var(--accent-soft); border: 1px solid var(--accent-border); display: flex; flex-direction: column; align-items: flex-start; gap: 6px; direction: ltr; text-align: left; }
+    .target-role-main { font-family: var(--font-en); font-size: clamp(1.1rem, 1.45vw, 1.32rem); font-weight: 700; color: var(--text-primary); line-height: 1.3; }
+    .target-role-sub { font-family: var(--font-en); font-size: 0.96rem; font-weight: 600; color: var(--accent-bright); }
+    .target-divider { height: 1px; background: var(--accent-border); opacity: 0.45; width: 100%; }
+    .target-philosophy { font-size: 0.93rem; color: var(--text-secondary); line-height: 1.65; font-weight: 500; }
+    .flow3-arrow { display: flex; align-items: center; justify-content: center; color: var(--accent-bright); }
+    .flow3-arrow svg { width: 36px; height: 28px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 8px var(--accent-glow)); }
+    .draw-line { stroke-dasharray: 48; stroke-dashoffset: 48; transition: stroke-dashoffset 0.7s var(--ease-editorial); }
+    .slide.active .draw-line { stroke-dashoffset: 0; }
+    .slide.active .flow3-arrow-1 .draw-line { transition-delay: 260ms; }
+    .slide.active .flow3-arrow-2 .draw-line { transition-delay: 460ms; }
+
+    /* Slide 3 */
+    .skills-grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; width: 100%; }
+    .skill-box { padding: 15px 12px; display: flex; flex-direction: column; height: 100%; gap: 10px; min-width: 0; }
+    .skills-grid-5:hover .skill-box:not(:hover) { opacity: 0.48; }
+    .skills-grid-5 .skill-box:hover { opacity: 1; transform: translateY(-2px); border-color: var(--accent-border); }
+    .box-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--inner-well-border); min-height: 44px; }
+    .box-title { font-size: 0.84rem; font-weight: 700; color: var(--accent-bright); line-height: 1.3; }
+    .box-count { font-size: 0.72rem; font-weight: 700; font-family: var(--font-en); color: var(--text-secondary); padding: 2px 8px; border-radius: var(--r-pill); background: var(--inner-well); border: 1px solid var(--inner-well-border); flex-shrink: 0; }
+    .skills-list { display: flex; flex-direction: column; justify-content: center; gap: 8px; flex: 1; }
+    .skill-item { width: 100%; padding: 10px 10px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px solid var(--inner-well-border); color: var(--text-primary); font-family: var(--font-en); font-size: 0.75rem; font-weight: 600; line-height: 1.36; direction: ltr; text-align: left; cursor: pointer; transition: var(--ease-smooth); display: flex; align-items: flex-start; gap: 7px; position: relative; z-index: 2; }
+    .skill-item:hover { background: var(--accent-soft); border-color: var(--accent-border); transform: translateY(-1px); }
+    .skill-item.is-priority { border-color: var(--accent-border); background: var(--accent-soft); }
+    .skill-item.selected { background: linear-gradient(135deg, rgba(56,189,248,0.24), rgba(139,92,246,0.20)); border-color: var(--accent-bright); box-shadow: 0 0 0 1px var(--accent-border), 0 10px 26px rgba(99,102,241,0.32); }
+    .s-num { font-size: 0.67rem; font-weight: 700; color: var(--accent-bright); background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 6px; padding: 1px 5px; flex-shrink: 0; line-height: 1.3; }
+    .priority-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-bright); margin-left: auto; margin-top: 5px; flex-shrink: 0; box-shadow: 0 0 8px var(--accent); }
+    .skill-detail-bar { padding: 14px 20px; display: flex; flex-direction: column; gap: 6px; min-height: 78px; transition: opacity 0.22s ease; }
+    .skill-detail-bar.swapping { opacity: 0.45; }
+    .sd-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .d-box { font-size: 0.72rem; font-weight: 700; color: var(--accent-bright); background: var(--accent-soft); border: 1px solid var(--accent-border); padding: 2px 10px; border-radius: var(--r-pill); flex-shrink: 0; }
+    .d-name { font-family: var(--font-en); font-size: 0.9rem; font-weight: 700; color: var(--text-primary); direction: ltr; }
+    .sd-desc { font-size: 0.85rem; color: var(--text-primary); line-height: 1.5; }
+    .sd-ai { color: var(--text-secondary); font-size: 0.82rem; }
+    .sd-ai strong { color: var(--accent-bright); font-weight: 600; }
+
+    /* Slide 4 */
+    .routine-strip { padding: 11px 18px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    .routine-label { font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); margin-left: 4px; }
+    .r-chip { padding: 6px 14px; border-radius: var(--r-pill); font-size: 0.82rem; font-weight: 600; background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--text-primary); }
+    .r-chip.is-break { background: var(--sage-soft); border: 1px dashed var(--sage-border); color: var(--sage); font-weight: 600; }
+    .r-arrow { color: var(--accent-bright); font-weight: 700; }
+    .tracks-panel { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; overflow-x: auto; }
+    .tracks-head { display: grid; grid-template-columns: 235px repeat(5, minmax(0, 1fr)) 1.45fr; gap: 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-secondary); text-align: center; padding-bottom: 6px; border-bottom: 1px solid var(--inner-well-border); min-width: 680px; }
+    .tracks-head .wk-head-btn { background: transparent; border: none; color: inherit; font-family: var(--font-ar); font-size: inherit; font-weight: inherit; cursor: pointer; padding: 4px 4px; border-radius: 8px; transition: var(--ease-smooth); position: relative; z-index: 2; }
+    .tracks-head .wk-head-btn:hover, .tracks-head .wk-head-btn.active { color: var(--accent-bright); background: var(--accent-soft); }
+    .tracks-head .spare-col { color: var(--warm-bright); font-weight: 700; }
+    .tracks-list-wrap { display: flex; flex-direction: column; gap: 8px; min-width: 680px; }
+    .track-row { display: grid; grid-template-columns: 235px 1fr; align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--r-sm); border: 1px solid transparent; background: var(--inner-well); cursor: pointer; transition: var(--ease-smooth); text-align: right; font-family: var(--font-ar); color: var(--text-primary); position: relative; z-index: 2; }
+    .track-row:hover { background: var(--accent-soft); border-color: var(--accent-border); }
+    .track-row.active { background: var(--accent-soft); border-color: var(--accent-border); box-shadow: 0 8px 20px var(--accent-glow); }
+    .track-name { font-size: 0.84rem; font-weight: 600; }
+    .track-grid-bar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)) 1.45fr; gap: 6px; height: 22px; align-items: center; }
+    .wk-cell { height: 100%; border-radius: 7px; background: rgba(255,255,255,0.03); border: 1px solid var(--inner-well-border); position: relative; overflow: hidden; }
+    .wk-cell.is-buffer { border: 1px dashed var(--warm-border); background: repeating-linear-gradient(-45deg, var(--warm-soft), var(--warm-soft) 5px, transparent 5px, transparent 10px); }
+    .wk-cell.filled::after { content: ""; position: absolute; inset: 0; border-radius: 6px; background: linear-gradient(90deg, rgba(99,102,241,0.50), rgba(56,189,248,0.62)); transform-origin: right center; transform: scaleX(0); transition: transform 0.68s var(--ease-editorial); transition-delay: var(--bd, 120ms); }
+    .slide.active .wk-cell.filled::after { transform: scaleX(1); }
+    .track-row.active .wk-cell.filled::after { background: linear-gradient(90deg, var(--sage), var(--accent), var(--prism)); box-shadow: 0 0 14px rgba(139,92,246,0.46); }
+    .buffer-row-note { margin-top: 2px; padding: 8px 12px; font-size: 0.8rem; color: var(--warm-bright); font-weight: 700; text-align: center; border: 1px dashed var(--warm-border); background: var(--warm-soft); border-radius: var(--r-sm); }
+    html[data-theme="light"] .buffer-row-note, html[data-theme="light"] .tracks-head .spare-col { color: var(--warm); }
+    .track-detail-card { padding: 13px 18px; display: flex; flex-direction: column; gap: 4px; }
+    .td-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .td-title { font-size: 0.96rem; font-weight: 700; color: var(--accent-bright); }
+    .td-range { font-size: 0.75rem; font-weight: 600; color: var(--text-primary); padding: 2px 10px; border-radius: var(--r-pill); background: var(--inner-well); border: 1px solid var(--inner-well-border); }
+    .td-note { font-size: 0.88rem; color: var(--text-primary); line-height: 1.5; }
+
+    /* Slide 5 */
+    .snake-stage { position: relative; width: 100%; }
+    .snake-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; overflow: visible; }
+    .wf-connector { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.76; filter: drop-shadow(0 0 8px rgba(56,189,248,0.46)); transition: stroke-dashoffset 0.55s var(--ease-editorial), opacity 0.3s ease; }
+    .wf-arrow-head { fill: var(--accent-bright); opacity: 0; transition: opacity 0.3s ease; }
+    .slide.active .wf-arrow-head { opacity: 0.95; transition-delay: var(--ad, 600ms); }
+    .wf-pulse-dot { fill: var(--warm); filter: drop-shadow(0 0 9px var(--warm-glow)); opacity: 0; }
+    .slide.active .wf-pulse-dot { opacity: 1; transition: opacity 0.6s ease 0.9s; }
+    .snake-grid { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "s1 s2 s3" "s6 s5 s4"; gap: 44px 48px; align-items: stretch; }
+    .sn-1 { grid-area: s1; } .sn-2 { grid-area: s2; } .sn-3 { grid-area: s3; } .sn-4 { grid-area: s4; } .sn-5 { grid-area: s5; } .sn-6 { grid-area: s6; }
+    .snake-card { padding: 17px 17px; display: flex; flex-direction: column; gap: 7px; height: 100%; cursor: pointer; text-align: right; font-family: var(--font-ar); color: var(--text-primary); }
+    .snake-card:hover { transform: translateY(-2px); border-color: var(--accent-border); }
+    .snake-card.active { background: var(--glass-bg-brass); border-color: var(--accent-bright); box-shadow: 0 12px 32px var(--accent-glow); }
+    .snake-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .wf-num { font-family: var(--font-en); font-size: 0.74rem; font-weight: 700; color: var(--accent-bright); padding: 2px 10px; border-radius: var(--r-pill); background: var(--accent-soft); border: 1px solid var(--accent-border); }
+    .snake-title { font-size: 0.94rem; font-weight: 700; color: var(--text-primary); line-height: 1.38; }
+    .snake-sub { font-family: var(--font-en); font-size: 0.76rem; color: var(--accent-bright); font-weight: 600; direction: ltr; text-align: right; }
+    .snake-desc { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.48; }
+    .wf-tip-strip { padding: 11px 18px; font-size: 0.84rem; color: var(--text-primary); display: flex; align-items: center; gap: 10px; }
+    .wf-tip-strip strong { color: var(--accent-bright); flex-shrink: 0; }
+
+    /* Slide 6 */
+    .example-grid { display: grid; grid-template-columns: 1.42fr 1fr; gap: 18px; align-items: stretch; }
+    .mindmap-card, .ba-card { padding: 15px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .mm-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 7px; border-bottom: 1px solid var(--inner-well-border); flex-wrap: wrap; }
+    .mm-title { font-family: var(--font-en); font-size: 0.84rem; font-weight: 700; color: var(--text-primary); display: inline-flex; align-items: center; gap: 8px; direction: ltr; }
+    .mm-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent-bright); box-shadow: 0 0 10px var(--accent); }
+    .mm-hint-pill { font-size: 0.72rem; color: var(--text-secondary); padding: 2px 10px; border-radius: var(--r-pill); border: 1px solid var(--inner-well-border); background: var(--inner-well); }
+    .mm-canvas { position: relative; width: 100%; min-height: 360px; padding: 20px 14px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px solid var(--inner-well-border); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .mm-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+    .mm-edge { fill: none; stroke: var(--accent); stroke-width: 1.7; opacity: 0.46; transition: stroke 0.25s ease, stroke-width 0.25s ease, opacity 0.25s ease; }
+    .mm-edge.lit { stroke: var(--accent-bright); stroke-width: 2.6; opacity: 1; filter: drop-shadow(0 0 6px var(--accent-glow)); }
+    .mm-edge.dim { opacity: 0.14; }
+    .mm-grid { position: relative; z-index: 2; width: 100%; display: grid; grid-template-columns: 1fr 1.16fr 1fr; grid-template-rows: auto auto auto; gap: 32px 44px; align-items: center; justify-items: center; direction: rtl; }
+    .mm-node { position: relative; z-index: 2; width: 100%; max-width: 175px; padding: 11px 10px; border-radius: 12px; background: var(--node-bg); backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%); border: 1px solid var(--glass-border-color); color: var(--text-primary); font-family: var(--font-ar); text-align: center; cursor: pointer; box-shadow: inset 0 1px 0.5px rgba(255,255,255,0.22), 0 8px 20px rgba(0,0,0,0.18); transition: var(--ease-smooth); display: flex; flex-direction: column; gap: 2px; }
+    .mm-node strong { font-family: var(--font-en); font-size: 0.79rem; font-weight: 700; color: var(--text-primary); direction: ltr; line-height: 1.25; }
+    .mm-node span { font-size: 0.70rem; color: var(--text-secondary); line-height: 1.25; }
+    .mm-node.hub { background: var(--glass-bg-brass); border: 1.5px solid var(--accent-bright); padding: 15px 12px; box-shadow: inset 0 1px 0.5px rgba(255,255,255,0.40), 0 0 32px rgba(139,92,246,0.36), 0 0 16px rgba(56,189,248,0.24); }
+    .mm-node.hub strong { font-size: 0.85rem; }
+    .mm-node.hub span { color: var(--accent-bright); font-weight: 600; }
+    .mm-node:hover, .mm-node.lit { border-color: var(--accent-bright); box-shadow: 0 0 0 1px var(--accent-border), 0 8px 22px var(--accent-glow); transform: translateY(-1px); }
+    .mm-node.dim { opacity: 0.38; }
+    .mm-edge-label { position: absolute; z-index: 3; transform: translate(-50%, -50%); background: var(--badge-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--glass-border-color); border-radius: var(--r-pill); padding: 1px 8px; font-size: 10px; font-weight: 600; color: var(--text-secondary); pointer-events: none; white-space: nowrap; transition: border-color 0.22s ease, color 0.22s ease, opacity 0.22s ease; }
+    .mm-edge-label.lit { border-color: var(--accent-bright); color: var(--text-primary); }
+    .mm-edge-label.dim { opacity: 0.18; }
+    .mm-note { padding: 9px 12px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px solid var(--inner-well-border); font-size: 0.81rem; color: var(--text-primary); text-align: center; line-height: 1.45; }
+    .ba-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--inner-well); padding: 4px; border-radius: var(--r-pill); border: 1px solid var(--inner-well-border); position: relative; z-index: 2; }
+    .ba-tab { padding: 7px 10px; border-radius: var(--r-pill); border: none; background: transparent; color: var(--text-secondary); font-family: var(--font-ar); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: var(--ease-smooth); }
+    .ba-tab.active { background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; box-shadow: 0 6px 18px rgba(99,102,241,0.40); }
+    .ba-pane { display: none; flex-direction: column; gap: 11px; flex: 1; position: relative; z-index: 2; }
+    .ba-pane.active { display: flex; }
+    .raw-wall { padding: 15px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px dashed var(--inner-well-border); font-size: 0.82rem; color: var(--text-muted); line-height: 1.85; text-align: justify; }
+    .split-mini { padding: 12px 14px; border-radius: var(--r-sm); background: var(--inner-well); border: 1px solid var(--inner-well-border); display: flex; flex-direction: column; gap: 8px; }
+    .split-mini.procedural { background: var(--accent-soft); border-color: var(--accent-border); }
+    .mini-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .mini-tag { padding: 2px 10px; border-radius: var(--r-pill); font-size: 0.72rem; font-weight: 700; color: var(--accent-bright); background: var(--accent-soft); border: 1px solid var(--accent-border); }
+    .progress-badge { font-family: var(--font-en); font-size: 0.74rem; font-weight: 700; color: var(--text-primary); padding: 2px 9px; border-radius: var(--r-pill); background: var(--inner-well); border: 1px solid var(--inner-well-border); direction: ltr; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+    .progress-badge.complete { border-color: var(--accent-bright); color: var(--accent-bright); box-shadow: 0 0 14px var(--accent-glow); }
+    .check-progress-track { width: 100%; height: 6px; border-radius: var(--r-pill); background: var(--inner-well); overflow: hidden; position: relative; }
+    .check-progress-fill { width: 0%; height: 100%; border-radius: var(--r-pill); background: linear-gradient(90deg, var(--sage), var(--accent), var(--prism), var(--warm)); box-shadow: 0 0 12px rgba(139,92,246,0.42); transition: width 0.32s var(--ease-editorial); position: relative; overflow: hidden; }
+    .check-progress-fill.complete::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.72), transparent); animation: shimmerSweep 1.3s var(--ease-editorial) infinite; }
+    @keyframes shimmerSweep { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+    .concept-text { font-size: 0.84rem; color: var(--text-primary); line-height: 1.55; }
+    .checklist { display: flex; flex-direction: column; gap: 8px; }
+    .check-item { display: flex; align-items: center; gap: 9px; font-size: 0.81rem; color: var(--text-primary); cursor: pointer; line-height: 1.4; }
+    .check-item input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; flex-shrink: 0; }
+    .check-item.done span { text-decoration: line-through; color: var(--text-muted); }
+
+    /* Slide 7 */
+    .closing-wrap { width: 100%; min-height: 62vh; display: flex; align-items: center; justify-content: center; }
+    .closing-card { width: 100%; max-width: 660px; border-radius: var(--r-lg); padding: 46px 34px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+    .closing-title { font-size: clamp(2.7rem, 5.2vw, 3.9rem); font-weight: 700; line-height: 1.15; background: linear-gradient(125deg, #7dd3fc 0%, #c084fc 48%, #fb923c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 6px 26px rgba(139,92,246,0.28)); }
+    html[data-theme="light"] .closing-title { background: linear-gradient(125deg, #0284c7 0%, #7c3aed 50%, #ea580c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: none; }
+    .closing-author { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 14px; border-top: 1px solid var(--inner-well-border); width: 100%; max-width: 440px; }
+    .closing-name { font-size: 1.32rem; font-weight: 700; color: var(--text-primary); }
+    .closing-role { font-family: var(--font-en); font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); direction: ltr; line-height: 1.45; }
+    .closing-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 4px; }
+    .social-btn { display: inline-flex; align-items: center; gap: 9px; padding: 11px 24px; color: var(--text-primary); text-decoration: none; font-family: var(--font-en); font-size: 0.9rem; font-weight: 600; direction: ltr; }
+    .social-btn svg { width: 18px; height: 18px; fill: var(--accent-bright); flex-shrink: 0; }
+    .social-btn:hover { background: var(--glass-bg-brass); border-color: var(--accent-bright); transform: translateY(-2px); box-shadow: 0 12px 28px var(--accent-glow); }
+    .secondary-btn { margin-top: 4px; padding: 10px 24px; color: var(--text-secondary); font-family: var(--font-ar); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .secondary-btn:hover { color: var(--text-primary); border-color: var(--accent-border); background: var(--accent-soft); transform: translateY(-1px); }
+
+    /* Modal & Toast */
+    .modal-backdrop { position: fixed; inset: 0; z-index: 80; background: var(--modal-backdrop); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.28s ease, visibility 0.28s ease; }
+    .modal-backdrop.open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .modal-card { width: 100%; max-width: 780px; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+    .modal-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--inner-well-border); }
+    .modal-top h3 { font-size: 1.15rem; font-weight: 700; color: var(--text-primary); }
+    .ov-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+    .ov-item { padding: 16px 14px; text-align: right; cursor: pointer; display: flex; flex-direction: column; gap: 6px; font-family: var(--font-ar); color: var(--text-primary); }
+    .ov-item:hover, .ov-item.active { background: var(--glass-bg-brass); border-color: var(--accent-bright); transform: translateY(-2px); }
+    .ov-num { font-family: var(--font-en); font-size: 0.72rem; font-weight: 700; color: var(--accent-bright); direction: ltr; text-align: right; }
+    .ov-title { font-size: 0.9rem; font-weight: 600; line-height: 1.35; }
+    .fs-toast { position: fixed; bottom: 76px; left: 50%; transform: translate(-50%, 14px); z-index: 95; padding: 10px 20px; font-size: 0.8rem; font-weight: 600; color: var(--text-primary); opacity: 0; pointer-events: none; transition: opacity 0.28s ease, transform 0.28s var(--ease-editorial); max-width: 92vw; text-align: center; }
+    .fs-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 1120px) {
+      .skills-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .example-grid { grid-template-columns: 1fr; }
+      .slide { align-items: flex-start; padding-top: 12px; }
+      .cover-wrap, .closing-wrap { min-height: auto; }
+    }
+    @media (max-width: 960px) {
+      .cover-grid { grid-template-columns: 1fr; gap: 24px; min-height: auto; }
+      .cover-right { align-items: center; text-align: center; }
+      .author-block { align-items: center; }
+      .author-role { text-align: center; }
+      .cover-left { min-height: 240px; }
+      .art-stage { width: min(260px, 75vw); }
+      .flow3-grid { grid-template-columns: 1fr; gap: 10px; }
+      .flow3-arrow svg { transform: rotate(-90deg); }
+      .snake-grid { grid-template-columns: 1fr; grid-template-areas: "s1" "s2" "s3" "s4" "s5" "s6"; gap: 12px; }
+      .snake-svg { display: none; }
+    }
+    @media (max-width: 680px) {
+      .top-bar { padding: 0 12px; height: 54px; }
+      .ctrl-btn span { display: none; }
+      .time-pill { padding: 6px 10px; font-size: 0.72rem; }
+      .slide { padding: 10px 14px 16px; }
+      .skills-grid-5 { grid-template-columns: 1fr; }
+      .mm-grid { gap: 16px 10px; }
+      .mm-node { padding: 8px 6px; }
+      .mm-node strong { font-size: 0.68rem; }
+      .mm-node span { font-size: 0.62rem; }
+      .mm-edge-label { display: none; }
+      .closing-card { padding: 32px 20px; }
+      .bottom-nav { gap: 6px; padding: 5px 8px; }
+      .nav-btn { padding: 6px 10px; font-size: 0.75rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-stage" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="cursor-spotlight" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="deck is-cover" id="deck">
+    <header class="top-bar">
+      <div class="top-right">
+        <div class="time-pill glass-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+          <span>أقل من 5 دقايق</span>
+        </div>
+      </div>
+
+      <div class="top-center">
+        <div class="counter-pill glass-pill" id="slideCounter">1 / 7</div>
+      </div>
+
+      <div class="top-left">
+        <button class="ctrl-btn glass-pill theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر">
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button class="ctrl-btn glass-pill" id="overviewBtn" type="button" aria-label="نظرة شاملة">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>نظرة شاملة</span>
+        </button>
+
+        <button class="ctrl-btn glass-pill" id="fullscreenBtn" type="button" aria-label="ملء الشاشة" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+          <span>ملء الشاشة</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage" id="stage">
+      <!-- SLIDE 1 -->
+      <section class="slide active" data-title="الغلاف">
+        <div class="cover-grid">
+          <div class="cover-right">
+            <h1 class="cover-title reveal" style="--d:60ms">
+              خطة<br />
+              <span class="accent">المسار المهني</span>
+            </h1>
+            <div class="cover-divider reveal" style="--d:140ms"></div>
+            <div class="author-block reveal" style="--d:200ms">
+              <div class="author-name">شريف مدحت هجرس</div>
+              <div class="author-role">Brand Strategist and Identity Designer - Academic Researcher</div>
+            </div>
+            <button class="primary-btn reveal" id="startBtn" type="button" style="--d:280ms">
+              <span>ابدأ العرض</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6l-6-6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="cover-left reveal" style="--d:180ms" aria-hidden="true">
+            <div class="art-stage">
+              <svg class="art-svg" viewBox="0 0 440 440">
+                <defs>
+                  <radialGradient id="auroraCore" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.44" />
+                    <stop offset="48%" stop-color="#8b5cf6" stop-opacity="0.28" />
+                    <stop offset="78%" stop-color="#fb7185" stop-opacity="0.11" />
+                    <stop offset="100%" stop-color="#04060e" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <g class="parallax-layer" data-depth="0.4">
+                  <circle cx="220" cy="220" r="180" fill="url(#auroraCore)" />
+                  <line x1="220" y1="26" x2="220" y2="414" stroke="rgba(167,139,250,0.22)" stroke-dasharray="4 6" />
+                  <line x1="26" y1="220" x2="414" y2="220" stroke="rgba(56,189,248,0.22)" stroke-dasharray="4 6" />
+                </g>
+                <g class="parallax-layer" data-depth="0.9">
+                  <g class="spin-slow">
+                    <circle cx="220" cy="220" r="178" fill="none" stroke="rgba(125,211,252,0.24)" />
+                    <circle cx="220" cy="220" r="146" fill="none" stroke="rgba(167,139,250,0.52)" stroke-dasharray="14 18" stroke-width="1.6" />
+                    <line x1="220" y1="34" x2="220" y2="52" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+                    <line x1="220" y1="388" x2="220" y2="406" stroke="#fb923c" stroke-width="2.4" stroke-linecap="round" />
+                  </g>
+                </g>
+                <g class="parallax-layer" data-depth="1.5">
+                  <g class="spin-rev">
+                    <circle cx="220" cy="220" r="106" fill="none" stroke="rgba(45,212,191,0.52)" stroke-dasharray="3 10" stroke-width="1.6" />
+                    <circle cx="326" cy="220" r="6" fill="#fb923c" class="node-breathe" />
+                    <circle cx="114" cy="220" r="5" fill="#2dd4bf" class="node-breathe" />
+                    <circle cx="220" cy="114" r="4.5" fill="#a78bfa" class="node-breathe" />
+                  </g>
+                </g>
+                <g class="parallax-layer" data-depth="2.2">
+                  <circle cx="220" cy="220" r="64" fill="none" stroke="rgba(125,211,252,0.36)" />
+                  <circle cx="220" cy="220" r="34" fill="rgba(139,92,246,0.24)" stroke="rgba(125,211,252,0.85)" stroke-width="1.6" />
+                  <circle cx="220" cy="220" r="9" fill="#fb923c" class="node-breathe" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2 -->
+      <section class="slide" data-title="أنا فين ورايح فين">
+        <div class="slide-inner">
+          <div class="head-block reveal" style="--d:40ms">
+            <h2 class="slide-headline">أنا فين <span class="accent">ورايح فين</span></h2>
+          </div>
+          <div class="flow3-grid">
+            <div class="flow3-box glass-card reveal" style="--d:110ms">
+              <div class="flow3-head">
+                <span class="icon-sq" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <h3>أنا فين دلوقتي</h3>
+              </div>
+              <ul class="flow3-list">
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                  </span>
+                  <span><span class="en">Brand Strategist and Identity Designer</span> (فريلانس)</span>
+                </li>
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </span>
+                  <span>معيد سابقاً في جامعة فاروس (سنتين)</span>
+                </li>
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </span>
+                  <span>ماجستير وباحث أكاديمي</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="flow3-arrow flow3-arrow-1 reveal" style="--d:170ms" aria-hidden="true">
+              <svg viewBox="0 0 36 28"><path class="draw-line" d="M32 14H5m7-7l-7 7 7 7"/></svg>
+            </div>
+
+            <div class="flow3-box glass-sage is-middle reveal" style="--d:220ms">
+              <div class="flow3-head">
+                <span class="icon-sq" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </span>
+                <h3>محطات قد أمر بيها</h3>
+              </div>
+              <ul class="flow3-list">
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </span>
+                  <span>توسيع الرؤية برّا البراندنج التقليدي</span>
+                </li>
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                  </span>
+                  <span>فهم أوسع لـ <span class="en">Systems</span> و<span class="en">Product</span> والتصميم متعدد التخصصات</span>
+                </li>
+                <li class="flow3-item">
+                  <span class="icon-sq" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  </span>
+                  <span>بناء <span class="en">Workflow</span> قوي بالـ <span class="en">AI</span> للبحث وتوجيه الأفكار</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="flow3-arrow flow3-arrow-2 reveal" style="--d:280ms" aria-hidden="true">
+              <svg viewBox="0 0 36 28"><path class="draw-line" d="M32 14H5m7-7l-7 7 7 7"/></svg>
+            </div>
+
+            <div class="flow3-box glass-brass is-target reveal" style="--d:330ms">
+              <div class="flow3-head">
+                <span class="icon-sq" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </span>
+                <h3>الهدف</h3>
+              </div>
+              <div class="target-body">
+                <div class="target-role-card">
+                  <div class="target-role-main">Lead Multidisciplinary Designer</div>
+                  <div class="target-role-sub">— Design Generalist</div>
+                </div>
+                <div class="target-divider"></div>
+                <p class="target-philosophy">
+                  جودة الفكرة والبروسيس والحكم على الجودة — مش مجرد تنفيذ باليد
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3 -->
+      <section class="slide" data-title="الـ 15 مهارة الأساسية">
+        <div class="slide-inner">
+          <div class="head-block reveal" style="--d:40ms">
+            <h2 class="slide-headline">الـ 15 مهارة الأساسية</h2>
+            <p class="slide-sub">بتغطي حوالي 50–70% من اللي محتاجه، والـ <span class="en">AI</span> واحدة منهم</p>
+          </div>
+          <div class="skills-grid-5 reveal" style="--d:110ms" id="skillsGrid"></div>
+          <div class="skill-detail-bar glass-brass reveal" style="--d:190ms" id="skillDetailBar"></div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4 -->
+      <section class="slide" data-title="خطة الـ 6 أسابيع">
+        <div class="slide-inner">
+          <div class="head-block reveal" style="--d:40ms">
+            <h2 class="slide-headline">خطة الـ 6 أسابيع</h2>
+          </div>
+          <div class="routine-strip glass-card reveal" style="--d:100ms">
+            <span class="routine-label">العادة اليومية:</span>
+            <span class="r-chip">سيشن 1 · ساعة ونص</span>
+            <span class="r-arrow">←</span>
+            <span class="r-chip is-break">بريك · نص ساعة</span>
+            <span class="r-arrow">←</span>
+            <span class="r-chip">سيشن 2 · ساعة ونص</span>
+          </div>
+          <div class="tracks-panel glass-card reveal" style="--d:160ms">
+            <div class="tracks-head" id="tracksHead">
+              <div>المحور</div>
+              <button class="wk-head-btn" type="button" data-week="1">أسبوع 1</button>
+              <button class="wk-head-btn" type="button" data-week="2">أسبوع 2</button>
+              <button class="wk-head-btn" type="button" data-week="3">أسبوع 3</button>
+              <button class="wk-head-btn" type="button" data-week="4">أسبوع 4</button>
+              <button class="wk-head-btn" type="button" data-week="5">أسبوع 5</button>
+              <button class="wk-head-btn spare-col" type="button" data-week="6">أسبوع 6 · احتياطي للظروف الشخصية</button>
+            </div>
+            <div class="tracks-list-wrap" id="tracksList"></div>
+            <div class="buffer-row-note">أسبوع 6 · احتياطي للظروف الشخصية</div>
+          </div>
+          <div class="track-detail-card glass-brass reveal" style="--d:220ms">
+            <div class="td-head">
+              <div class="td-title" id="tdTitle"></div>
+              <div class="td-range" id="tdRange"></div>
+            </div>
+            <p class="td-note" id="tdNote"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5 -->
+      <section class="slide" data-title="الـ Workflow بتاع المعلومة">
+        <div class="slide-inner">
+          <div class="head-block reveal" style="--d:40ms">
+            <h2 class="slide-headline">الـ <span class="en">Workflow</span> بتاع المعلومة</h2>
+          </div>
+          <div class="snake-stage reveal" style="--d:120ms" id="snakeStage">
+            <svg class="snake-svg" id="snakeSvg" aria-hidden="true"></svg>
+            <div class="snake-grid">
+              <button class="snake-card glass-card sn-1 active" id="wf-1" type="button" data-wf="0">
+                <div class="snake-top"><span class="wf-num">01</span></div>
+                <div class="snake-title">01 · التجميع ورسم الخريطة</div>
+                <div class="snake-sub">Source Mapping</div>
+                <div class="snake-desc">تجميع المصادر ورسم خريطة الموضوع قبل الحفظ</div>
+              </button>
+              <button class="snake-card glass-card sn-2" id="wf-2" type="button" data-wf="1">
+                <div class="snake-top"><span class="wf-num">02</span></div>
+                <div class="snake-title">02 · فصل النظري عن العملي</div>
+                <div class="snake-sub">Conceptual vs. Procedural</div>
+                <div class="snake-desc">فهم المفهوم لوحده وخطوات التنفيذ لوحدها</div>
+              </button>
+              <button class="snake-card glass-card sn-3" id="wf-3" type="button" data-wf="2">
+                <div class="snake-top"><span class="wf-num">03</span></div>
+                <div class="snake-title">03 · الشرح البصري أولاً</div>
+                <div class="snake-sub">Visual-First</div>
+                <div class="snake-desc">تحويل الكلام لدايجرام وعلاقات مرئية</div>
+              </button>
+              <button class="snake-card glass-card sn-4" id="wf-4" type="button" data-wf="3">
+                <div class="snake-top"><span class="wf-num">04</span></div>
+                <div class="snake-title">04 · التوزيع على أداتين</div>
+                <div class="snake-sub">Notion &amp; Obsidian</div>
+                <div class="snake-desc">التنظيم والمشاريع في <span class="en">Notion</span>، والخرائط والربط في <span class="en">Obsidian</span></div>
+              </button>
+              <button class="snake-card glass-card sn-5" id="wf-5" type="button" data-wf="4">
+                <div class="snake-top"><span class="wf-num">05</span></div>
+                <div class="snake-title">05 · الدمج والربط</div>
+                <div class="snake-sub">Synthesis &amp; Linking</div>
+                <div class="snake-desc">ربط المعلومة الجديدة بالمعرفة القديمة في سيستم واحد</div>
+              </button>
+              <button class="snake-card glass-card sn-6" id="wf-6" type="button" data-wf="5">
+                <div class="snake-top"><span class="wf-num">06</span></div>
+                <div class="snake-title">06 · المراجعة على فترات</div>
+                <div class="snake-sub">Spaced Review</div>
+                <div class="snake-desc">مراجعة ذكية سريعة على فترات لتثبيت الفهم</div>
+              </button>
+            </div>
+          </div>
+          <div class="wf-tip-strip glass-brass reveal" style="--d:200ms">
+            <strong>مثال سريع:</strong>
+            <span id="wfTipText">النتيجة بتبان بسرعة لأن المعلومة بتتحول لخريطة بصرية وخطوات تطبيق مباشرة بدل قراءة خام.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6 -->
+      <section class="slide" data-title="مثال عملي · Typography Hierarchy">
+        <div class="slide-inner">
+          <div class="head-block reveal" style="--d:40ms">
+            <h2 class="slide-headline">مثال عملي · <span class="en">Typography Hierarchy</span></h2>
+          </div>
+          <div class="example-grid">
+            <div class="mindmap-card glass-card reveal" style="--d:110ms">
+              <div class="mm-header">
+                <div class="mm-title">
+                  <span class="mm-dot"></span>
+                  <span>Obsidian · Visual Map</span>
+                </div>
+                <span class="mm-hint-pill">مرّر أو اضغط على أي عقدة</span>
+              </div>
+              <div class="mm-canvas" id="mmCanvas">
+                <svg class="mm-svg" id="mmSvg"></svg>
+                <div class="mm-grid">
+                  <button class="mm-node" id="node-scale" type="button" data-note="Scale (الحجم): بيُبرز فرق الأهمية بين العنوان الرئيسي والفرعي والمتن بسرعة.">
+                    <strong>Scale</strong><span>الحجم</span>
+                  </button>
+                  <button class="mm-node" id="node-contrast" type="button" data-note="Contrast (التباين): بيدعم التمييز الفوري بين المستويات البصرية.">
+                    <strong>Contrast</strong><span>التباين</span>
+                  </button>
+                  <button class="mm-node" id="node-weight" type="button" data-note="Weight (الوزن): بيوازن القوة البصرية بدل تكديس الخطوط.">
+                    <strong>Weight</strong><span>الوزن</span>
+                  </button>
+                  <button class="mm-node" id="node-spacing" type="button" data-note="Spacing (المسافات): بينظّم التنفس بين السطور والبلوكات.">
+                    <strong>Spacing</strong><span>المسافات</span>
+                  </button>
+                  <button class="mm-node hub lit" id="node-hub" type="button" data-note="Typography Hierarchy: المركز اللي بيربط كل عناصر التنظيم البصري للنص.">
+                    <strong>Typography Hierarchy</strong><span>التدرج الهرمي</span>
+                  </button>
+                  <button class="mm-node" id="node-alignment" type="button" data-note="Alignment (المحاذاة): بيوجّه مسار العين بسلاسة على الصفحة.">
+                    <strong>Alignment</strong><span>المحاذاة</span>
+                  </button>
+                  <button class="mm-node" id="node-color" type="button" data-note="Color (اللون): بيفرّق بين الأساسي والثانوي ونقاط التركيز.">
+                    <strong>Color</strong><span>اللون</span>
+                  </button>
+                  <button class="mm-node" id="node-readability" type="button" data-note="Readability (سهولة القراءة): بيحكم راحة العين واستمرارية الفهم.">
+                    <strong>Readability</strong><span>سهولة القراءة</span>
+                  </button>
+                  <button class="mm-node" id="node-scanning" type="button" data-note="Scanning (القراءة السريعة): بيُسرّع التقاط الفكرة الأساسية في 3 ثواني.">
+                    <strong>Scanning</strong><span>القراءة السريعة</span>
+                  </button>
+                </div>
+                <div id="mmLabelsLayer"></div>
+              </div>
+              <div class="mm-note" id="mmNote">Typography Hierarchy: المركز اللي بيربط كل عناصر التنظيم البصري للنص.</div>
+            </div>
+
+            <div class="ba-card glass-card reveal" style="--d:180ms">
+              <div class="ba-tabs" role="tablist">
+                <button class="ba-tab" type="button" data-tab="before">قبل · نص خام</button>
+                <button class="ba-tab active" type="button" data-tab="after">بعد · منظم وعملي</button>
+              </div>
+              <div class="ba-pane" id="pane-before">
+                <div class="raw-wall">
+                  الهرمية البصرية في الخطوط أو Typography Hierarchy معناها إنك ترتب النصوص بحيث القارئ يعرف يقرأ إيه الأول وإيه التاني من غير مجهود، وده بيحتاج تستخدم فرق حجم واضح Scale عشان تفرق بين العنوان الرئيسي والفرعي والمتن، وكمان مهم تلعب على أوزان الخطوط Weight والتباين Contrast وتفتح مسافات التنفس Spacing بين البلوكات وتحافظ على المحاذاة Alignment وتوظف اللون Color عشان تفرّق بين النص الأساسي والثانوي، وفي النهاية الهدف إنك تحسن سهولة القراءة Readability وتخلي العين تعمل مسح سريع Scanning وتفهم الفكرة في ثواني بدل ما تبقى مجرد كتلة كلام متعبة.
+                </div>
+              </div>
+              <div class="ba-pane active" id="pane-after">
+                <div class="split-mini">
+                  <div class="mini-head"><span class="mini-tag">Conceptual · المفهوم</span></div>
+                  <p class="concept-text">العين لازم تلقط العنوان في ثانية، وتفهم الترتيب من غير ما تبذل مجهود.</p>
+                </div>
+                <div class="split-mini procedural">
+                  <div class="mini-head">
+                    <span class="mini-tag">Procedural · التطبيق العملي</span>
+                    <span class="progress-badge" id="checkCount">0 / 5</span>
+                  </div>
+                  <div class="check-progress-track"><div class="check-progress-fill" id="checkFill"></div></div>
+                  <div class="checklist">
+                    <label class="check-item"><input type="checkbox" /><span>حدد مستوى الأهمية (عنوان رئيسي / فرعي / متن)</span></label>
+                    <label class="check-item"><input type="checkbox" /><span>اضبط فرق الحجم <span class="en">Scale</span> بوضوح</span></label>
+                    <label class="check-item"><input type="checkbox" /><span>فرّق بالوزن <span class="en">Weight</span> بدل تكديس الخطوط</span></label>
+                    <label class="check-item"><input type="checkbox" /><span>افتح مسافات التنفس <span class="en">Spacing</span> بين البلوكات</span></label>
+                    <label class="check-item"><input type="checkbox" /><span>راجع المسح السريع للعين على النص في 3 ثواني</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7 -->
+      <section class="slide" data-title="شكراً">
+        <div class="closing-wrap">
+          <div class="closing-card glass-card reveal" style="--d:80ms">
+            <h2 class="closing-title">شكراً</h2>
+            <div class="closing-author">
+              <div class="closing-name">شريف مدحت هجرس</div>
+              <div class="closing-role">Brand Strategist and Identity Designer - Academic Researcher</div>
+            </div>
+            <div class="closing-links">
+              <a class="social-btn glass-pill" href="https://www.behance.net/sherifhagras" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988H0V5.021h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zM3 11h3.584c2.508 0 2.906-3-.312-3H3v3zm3.391 3H3v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/></svg>
+                <span>Behance</span>
+              </a>
+              <a class="social-btn glass-pill" href="https://www.linkedin.com/in/sherifhagras/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+            <button class="secondary-btn glass-pill" id="restartBtn" type="button">العودة للبداية</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="bottom-nav-wrap">
+      <nav class="bottom-nav glass-pill" aria-label="التنقل بين الشرائح">
+        <button class="nav-btn" id="prevBtn" type="button">
+          <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+          <span>السابق</span>
+        </button>
+        <div class="dots" id="dots"></div>
+        <button class="nav-btn" id="nextBtn" type="button">
+          <span>التالي</span>
+          <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="overviewModal" role="dialog" aria-modal="true" aria-label="نظرة شاملة">
+    <div class="modal-card glass-card">
+      <div class="modal-top">
+        <h3>نظرة شاملة</h3>
+        <button class="ctrl-btn glass-pill" id="closeOverviewBtn" type="button">اقفل</button>
+      </div>
+      <div class="ov-grid" id="ovGrid"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const rootEl = document.documentElement;
+      const deck = document.getElementById("deck");
+      const stage = document.getElementById("stage");
+      const slides = Array.from(document.querySelectorAll(".slide"));
+      const total = slides.length;
+      let current = 0;
+
+      const savedTheme = (() => { try { return localStorage.getItem("lg-theme-v2"); } catch { return null; } })();
+      rootEl.setAttribute("data-theme", (savedTheme === "light" || savedTheme === "dark") ? savedTheme : "dark");
+
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        const next = rootEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        rootEl.setAttribute("data-theme", next);
+        try { localStorage.setItem("lg-theme-v2", next); } catch {}
+        requestAnimationFrame(() => recalculateConnectors());
+      });
+
+      let targetX = window.innerWidth * 0.5, targetY = window.innerHeight * 0.5;
+      let curX = targetX, curY = targetY, parallaxX = 0, parallaxY = 0, pCurX = 0, pCurY = 0;
+      const parallaxLayers = Array.from(document.querySelectorAll(".parallax-layer"));
+
+      window.addEventListener("pointermove", (e) => {
+        targetX = e.clientX; targetY = e.clientY;
+        parallaxX = (e.clientX / window.innerWidth - 0.5) * 2;
+        parallaxY = (e.clientY / window.innerHeight - 0.5) * 2;
+      }, { passive: true });
+
+      document.addEventListener("pointermove", (e) => {
+        const card = e.target.closest(".glass-card, .glass-pill, .glass-brass, .glass-sage");
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+      }, { passive: true });
+
+      function animateAmbient() {
+        curX += (targetX - curX) * 0.08; curY += (targetY - curY) * 0.08;
+        rootEl.style.setProperty("--cm-x", `${curX}px`); rootEl.style.setProperty("--cm-y", `${curY}px`);
+        pCurX += (parallaxX - pCurX) * 0.06; pCurY += (parallaxY - pCurY) * 0.06;
+        parallaxLayers.forEach((layer) => {
+          const depth = Number(layer.dataset.depth || 1);
+          layer.style.transform = `translate3d(${(pCurX * depth * 12).toFixed(2)}px, ${(pCurY * depth * 10).toFixed(2)}px, 0)`;
+        });
+        requestAnimationFrame(animateAmbient);
+      }
+      requestAnimationFrame(animateAmbient);
+
+      const skillBoxes = [
+        { title: "مهارات الرفع والتشغيل", count: "4", skills: [
+          { num: 1, name: "Learn How to Learn", priority: true, desc: "أهم مهارة في المسار كله؛ بتخليني أتعلم أي مجال أو أداة جديدة بسرعة وفهم حقيقي.", ai: "بيسرّعها بتقسيم المواضيع الكبيرة وتبسيط المفاهيم واختبار فهمي." },
+          { num: 2, name: "AI (Applied AI & Research)", desc: "جزء أساسي من شغلي اليومي في البحث وتوليد الأفكار وبناء البروسيس.", ai: "هو نفسه الأداة اللي بضاعف بيها سرعتي وقدرتي على التحليل." },
+          { num: 3, name: "Systems & Workflows Thinking", desc: "بتحوّل الشغل من اجتهاد عشوائي لخطوات واضحة قابلة للتكرار والتطوير.", ai: "بيساعدني أختبر وأراجع سلاسل الشغل وأكتشف أي خطوة مكررة." },
+          { num: 4, name: "Personal Knowledge Management (PKM)", desc: "بتخليني أحفظ وأربط اللي بتعلمه صح عشان أرجعله وقت الشغل.", ai: "بيحوّل الملاحظات العشوائية لملخصات منظمة جاهزة للربط." }
+        ]},
+        { title: "أساس المهنة", count: "4", skills: [
+          { num: 5, name: "Design Foundations", desc: "القواعد الثابتة اللي بتخلي عيني تحكم على جودة أي تصميم بغض النظر عن الأداة.", ai: "بيديني أمثلة مقارنة ونقد بصري يوضّح الغلط والصح." },
+          { num: 6, name: "Layout", desc: "تنظيم العناصر والمساحات البيضاء عشان التصميم يبان متوازن وسهل القراءة.", ai: "بيقترح بدائل Grids ويراجع توازن المساحات في التصميم." },
+          { num: 7, name: "Typography", desc: "أقوى وأسرع عنصر بيرفع جودة ومقروئية أي تصميم ويوجه عين القارئ.", ai: "بيساعدني أختبر Type Scales وأنتقد ترتيب القراءة." },
+          { num: 8, name: "Color Systems & Theory", desc: "بناء أنظمة ألوان متماسكة بتخدم الفكرة وتضمن تباين ووضوح بصري.", ai: "بيولّد Palettes متوازنة ويفحص التباين بسرعة." }
+        ]},
+        { title: "صلب الحرفة والبراندنج", count: "2", skills: [
+          { num: 9, name: "Branding (Brand Strategy & Visual Identity)", desc: "الأساس الاستراتيجي والبصري اللي ببني منه هوية متكاملة مش مجرد لوجو.", ai: "بيسرّع بحث السوق وتحليل المنافسين واختبار زوايا التمركز." },
+          { num: 10, name: "Art Direction & Creative Critique", desc: "توجيه الشكل العام والحكم على الجودة وتصحيح المسار قبل التسليم.", ai: "بيشتغل كشريك نقدي يطلّع لي نقط ضعف مش واخد بالي منها." }
+        ]},
+        { title: "العمل مع العملاء", count: "2", skills: [
+          { num: 11, name: "Presentation (Storytelling & Pitching)", desc: "تحويل القرارات التصميمية لقصة منطقية ومقنعة تخلي العميل يفهم قيمة الشغل.", ai: "بيرتبلي هيكل العرض ويصيغ الرسائل بشكل مباشر ومقنع." },
+          { num: 12, name: "Communication", desc: "توصيل الأفكار وإدارة التوقعات والمناقشات بوضوح ومن غير سوء فهم.", ai: "بيساعدني أراجع صياغة الردود والإيميلات قبل ما تتبعت." }
+        ]},
+        { title: "الجانب المهني والبيزنس", count: "3", skills: [
+          { num: 13, name: "Personal Branding", desc: "توضيح شخصيتي وخبرتي للناس عشان يجذبلي الشغل المناسب لمساري الجديد.", ai: "بيساعدني أحافظ على نبرة ثابتة وأطلع أفكار محتوى من شغلي." },
+          { num: 14, name: "Positioning & Client Acquisition (Sales)", desc: "تحديد مكانتي في السوق وإزاي أوصل للعميل الصح وأقفل المشروع بثقة.", ai: "بيحلل مشاكل العملاء المحتملين ويصيغ رسائل تواصل مخصصة." },
+          { num: 15, name: "Freelancing (Pricing, Scope & Contracts)", desc: "حماية وقتي وجهدي بتسعير سليم ونطاق عمل واضح وعقود مظبوطة.", ai: "بيساعدني أراجع بنود الـ Scope والـ Proposals قبل التعاقد." }
+        ]}
+      ];
+
+      const skillsGrid = document.getElementById("skillsGrid");
+      const skillDetailBar = document.getElementById("skillDetailBar");
+      skillsGrid.innerHTML = skillBoxes.map((box, bIdx) => `
+        <div class="skill-box glass-card">
+          <div class="box-head"><span class="box-title">${box.title}</span><span class="box-count">${box.count}</span></div>
+          <div class="skills-list">
+            ${box.skills.map((s, sIdx) => `
+              <button class="skill-item ${s.priority ? "is-priority" : ""}" type="button" data-b="${bIdx}" data-s="${sIdx}">
+                <span class="s-num">#${s.num}</span><span>${s.name}</span>
+                ${s.priority ? '<span class="priority-dot" title="الأولوية الأولى"></span>' : ""}
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      function selectSkill(bIdx, sIdx) {
+        const box = skillBoxes[bIdx], s = box.skills[sIdx];
+        document.querySelectorAll(".skill-item").forEach((el) => el.classList.toggle("selected", Number(el.dataset.b) === bIdx && Number(el.dataset.s) === sIdx));
+        skillDetailBar.classList.add("swapping");
+        setTimeout(() => {
+          skillDetailBar.innerHTML = `<div class="sd-top"><span class="d-box">${box.title}</span><span class="d-name">#${s.num} ${s.name}</span></div><div class="sd-desc"><strong>دورها في المسار:</strong> ${s.desc} <span class="sd-ai">· <strong>دور الـ AI:</strong> ${s.ai}</span></div>`;
+          skillDetailBar.classList.remove("swapping");
+        }, 90);
+      }
+      skillsGrid.addEventListener("click", (e) => { const btn = e.target.closest(".skill-item"); if (btn) selectSkill(Number(btn.dataset.b), Number(btn.dataset.s)); });
+      selectSkill(0, 0);
+
+      const tracks = [
+        { name: "أساس التشغيل والتعلم", weeks: [1, 2], range: "أسبوع 1–2", note: "تثبيت عادة التعلم اليومية، تجهيز الـ PKM، ودمج أدوات الـ AI في البحث وتنظيم الملاحظات." },
+        { name: "عقلية التوجيه وصلب البراندنج", weeks: [1, 2, 3], range: "أسبوع 1–3", note: "التركيز على الاستراتيجية، التفكير المنظومي، وتقوية العين النقدية والـ Art Direction." },
+        { name: "القوة البصرية", weeks: [2, 3, 4], range: "أسبوع 2–4", note: "تعميق أساسيات الـ Layout والـ Typography وأنظمة الألوان مع نقد بصري تطبيقي." },
+        { name: "العرض والتواصل والظهور", weeks: [3, 4, 5], range: "أسبوع 3–5", note: "تحسين العرض (Pitching)، التواصل مع العملاء، وتوضيح الهوية المهنية في السوق." },
+        { name: "الشغل والدمج الشامل", weeks: [4, 5], range: "أسبوع 4–5", note: "تجميع كل المحاور في مشروع تطبيقي متكامل ومراجعة جاهزية البورتفوليو والتسعير." }
+      ];
+      const weekNotes = {
+        1: { title: "أسبوع 1 · التأسيس والانطلاقة", range: "الأسبوع الأول", note: "بداية أساس التشغيل والتعلم مع فتح مسار عقلية التوجيه وصلب البراندنج." },
+        2: { title: "أسبوع 2 · البناء البصري والاستراتيجية", range: "الأسبوع الثاني", note: "استكمال التعلم والبراندنج مع دخول مسار القوة البصرية." },
+        3: { title: "أسبوع 3 · التداخل والتطبيق", range: "الأسبوع الثالث", note: "ذروة التداخل بين البراندنج والقوة البصرية وبداية العرض والتواصل والظهور." },
+        4: { title: "أسبوع 4 · تعميق الجودة والدمج", range: "الأسبوع الرابع", note: "إنهاء القوة البصرية مع استمرار التواصل وبداية الشغل والدمج الشامل." },
+        5: { title: "أسبوع 5 · الإخراج والتطبيق الشامل", range: "الأسبوع الخامس", note: "إنهاء مساري الظهور والدمج الشامل بمشروع متكامل يثبت الفكرة والبروسيس." },
+        6: { title: "أسبوع 6 · احتياطي للظروف الشخصية", range: "Buffer Week", note: "أسبوع أمان مرن لتعويض أي يوم أو ظروف شخصية ومراجعة الفجوات من غير ما الخطة تقع." }
+      };
+      const tracksList = document.getElementById("tracksList");
+      const tdTitle = document.getElementById("tdTitle"), tdRange = document.getElementById("tdRange"), tdNote = document.getElementById("tdNote");
+      tracksList.innerHTML = tracks.map((t, i) => `
+        <button class="track-row" type="button" data-idx="${i}">
+          <span class="track-name">${t.name}</span>
+          <span class="track-grid-bar">${[1,2,3,4,5,6].map((w) => `<span class="wk-cell ${w === 6 ? "is-buffer" : ""} ${t.weeks.includes(w) ? "filled" : ""}" style="--bd:${(i * 90 + w * 55)}ms"></span>`).join("")}</span>
+        </button>
+      `).join("");
+      function selectTrack(idx) {
+        const t = tracks[idx];
+        document.querySelectorAll(".track-row").forEach((r) => r.classList.toggle("active", Number(r.dataset.idx) === idx));
+        document.querySelectorAll(".wk-head-btn").forEach((b) => b.classList.remove("active"));
+        tdTitle.textContent = t.name; tdRange.textContent = t.range; tdNote.textContent = t.note;
+      }
+      function selectWeek(wk) {
+        const w = weekNotes[wk];
+        document.querySelectorAll(".track-row").forEach((r) => r.classList.remove("active"));
+        document.querySelectorAll(".wk-head-btn").forEach((b) => b.classList.toggle("active", Number(b.dataset.week) === wk));
+        tdTitle.textContent = w.title; tdRange.textContent = w.range; tdNote.textContent = w.note;
+      }
+      tracksList.addEventListener("click", (e) => { const row = e.target.closest(".track-row"); if (row) selectTrack(Number(row.dataset.idx)); });
+      document.getElementById("tracksHead").addEventListener("click", (e) => { const btn = e.target.closest(".wk-head-btn"); if (btn) selectWeek(Number(btn.dataset.week)); });
+      selectTrack(0);
+
+      const snakeStage = document.getElementById("snakeStage"), snakeSvg = document.getElementById("snakeSvg");
+      const wfTips = [
+        "تجميع المصادر ورسم الخريطة الأول بيمنع التشتت قبل ما تدخل في التفاصيل.",
+        "فصل الفهم النظري عن الخطوات العملية بيخلّيك تعرف إيه اللي يتطبق فوراً.",
+        "العقل البصري بيستوعب العلاقات أسرع بكتير من قراءة فقرات طويلة.",
+        "Notion للمشاريع والتاسكات، وObsidian للمعرفة والروابط الطويلة المدى.",
+        "ربط الجديد بالقديم هو اللي بيحوّل المعلومة لفهم حقيقي يظهر في شغلك.",
+        "مراجعة سريعة على فترات بتثبّت الفكرة من غير مجهود حفظ مرهق."
+      ];
+      const wfTipText = document.getElementById("wfTipText");
+      document.querySelectorAll(".snake-card").forEach((card) => card.addEventListener("click", () => {
+        document.querySelectorAll(".snake-card").forEach((c) => c.classList.toggle("active", c === card));
+        wfTipText.textContent = wfTips[Number(card.dataset.wf)] || "";
+      }));
+      function drawWorkflowConnectors() {
+        if (!snakeStage || !snakeSvg) return;
+        if (window.innerWidth <= 960) { snakeSvg.innerHTML = ""; return; }
+        const sRect = snakeStage.getBoundingClientRect();
+        if (sRect.width === 0 || sRect.height === 0) return;
+        const r = (id) => {
+          const el = document.getElementById(id); if (!el) return null;
+          const b = el.getBoundingClientRect();
+          return { left: b.left - sRect.left, right: b.right - sRect.left, top: b.top - sRect.top, bottom: b.bottom - sRect.top, cx: b.left - sRect.left + b.width / 2, cy: b.top - sRect.top + b.height / 2 };
+        };
+        const c1 = r("wf-1"), c2 = r("wf-2"), c3 = r("wf-3"), c4 = r("wf-4"), c5 = r("wf-5"), c6 = r("wf-6");
+        if (!c1 || !c2 || !c3 || !c4 || !c5 || !c6) return;
+        const segs = [
+          { d: `M ${c1.left} ${c1.cy} L ${c2.right + 4} ${c2.cy}`, head: [c2.right + 2, c2.cy, 180], delay: 120 },
+          { d: `M ${c2.left} ${c2.cy} L ${c3.right + 4} ${c3.cy}`, head: [c3.right + 2, c3.cy, 180], delay: 240 },
+          { d: `M ${c3.cx} ${c3.bottom} L ${c4.cx} ${c4.top - 4}`, head: [c4.cx, c4.top - 2, 90], delay: 360 },
+          { d: `M ${c4.right} ${c4.cy} L ${c5.left - 4} ${c5.cy}`, head: [c5.left - 2, c5.cy, 0], delay: 480 },
+          { d: `M ${c5.right} ${c5.cy} L ${c6.left - 4} ${c6.cy}`, head: [c6.left - 2, c6.cy, 0], delay: 600 }
+        ];
+        const ns = "http://www.w3.org/2000/svg"; snakeSvg.innerHTML = "";
+        const isActive = slides[4] && slides[4].classList.contains("active");
+        segs.forEach((seg) => {
+          const p = document.createElementNS(ns, "path"); p.setAttribute("d", seg.d); p.setAttribute("class", "wf-connector");
+          snakeSvg.appendChild(p); const len = p.getTotalLength();
+          p.style.strokeDasharray = `${len}`; p.style.strokeDashoffset = isActive ? "0" : `${len}`; p.style.transitionDelay = `${seg.delay}ms`;
+          const head = document.createElementNS(ns, "polygon"); head.setAttribute("points", "0,-5 9,0 0,5"); head.setAttribute("class", "wf-arrow-head");
+          head.setAttribute("transform", `translate(${seg.head[0]}, ${seg.head[1]}) rotate(${seg.head[2]})`);
+          head.style.setProperty("--ad", `${seg.delay + 280}ms`); snakeSvg.appendChild(head);
+        });
+        const fullPathD = `M ${c1.cx} ${c1.cy} L ${c2.cx} ${c2.cy} L ${c3.cx} ${c3.cy} L ${c4.cx} ${c4.cy} L ${c5.cx} ${c5.cy} L ${c6.cx} ${c6.cy}`;
+        const dot = document.createElementNS(ns, "circle"); dot.setAttribute("r", "4.5"); dot.setAttribute("class", "wf-pulse-dot");
+        const anim = document.createElementNS(ns, "animateMotion"); anim.setAttribute("dur", "5.5s"); anim.setAttribute("repeatCount", "indefinite"); anim.setAttribute("path", fullPathD);
+        dot.appendChild(anim); snakeSvg.appendChild(dot);
+      }
+
+      document.querySelectorAll(".ba-tab").forEach((tab) => tab.addEventListener("click", () => {
+        const target = tab.dataset.tab;
+        document.querySelectorAll(".ba-tab").forEach((t) => t.classList.toggle("active", t === tab));
+        document.getElementById("pane-before").classList.toggle("active", target === "before");
+        document.getElementById("pane-after").classList.toggle("active", target === "after");
+      }));
+
+      const checkboxes = Array.from(document.querySelectorAll(".check-item input[type='checkbox']"));
+      const checkCountEl = document.getElementById("checkCount"), checkFill = document.getElementById("checkFill");
+      function updateChecklist() {
+        const done = checkboxes.filter((c) => c.checked).length;
+        checkCountEl.textContent = `${done} / ${checkboxes.length}`;
+        checkFill.style.width = `${(done / checkboxes.length) * 100}%`;
+        const isDone = done === checkboxes.length;
+        checkFill.classList.toggle("complete", isDone); checkCountEl.classList.toggle("complete", isDone);
+      }
+      checkboxes.forEach((cb) => cb.addEventListener("change", () => { cb.closest(".check-item").classList.toggle("done", cb.checked); updateChecklist(); }));
+      updateChecklist();
+
+      const mmCanvas = document.getElementById("mmCanvas"), mmSvg = document.getElementById("mmSvg"), mmLabelsLayer = document.getElementById("mmLabelsLayer"), mmNote = document.getElementById("mmNote");
+      const edgeSpecs = [
+        { id: "e-scale", from: "node-scale", fromSide: "bottom", to: "node-hub", toSide: "top", toRatio: 0.28, label: "يُبرز" },
+        { id: "e-contrast", from: "node-contrast", fromSide: "bottom", to: "node-hub", toSide: "top", toRatio: 0.50, label: "يدعم" },
+        { id: "e-weight", from: "node-weight", fromSide: "bottom", to: "node-hub", toSide: "top", toRatio: 0.72, label: "يوازن" },
+        { id: "e-spacing", from: "node-spacing", fromSide: "left", to: "node-hub", toSide: "right", toRatio: 0.50, label: "ينظّم" },
+        { id: "e-alignment", from: "node-alignment", fromSide: "right", to: "node-hub", toSide: "left", toRatio: 0.50, label: "يوجّه" },
+        { id: "e-color", from: "node-color", fromSide: "top", to: "node-hub", toSide: "bottom", toRatio: 0.28, label: "يفرّق" },
+        { id: "e-readability", from: "node-readability", fromSide: "top", to: "node-hub", toSide: "bottom", toRatio: 0.50, label: "يحكم" },
+        { id: "e-scanning", from: "node-scanning", fromSide: "top", to: "node-hub", toSide: "bottom", toRatio: 0.72, label: "يُسرّع" }
+      ];
+      function getAnchor(rect, cRect, side, ratio = 0.5) {
+        const left = rect.left - cRect.left, top = rect.top - cRect.top;
+        if (side === "left") return { x: left, y: top + rect.height * ratio };
+        if (side === "right") return { x: left + rect.width, y: top + rect.height * ratio };
+        if (side === "top") return { x: left + rect.width * ratio, y: top };
+        return { x: left + rect.width * ratio, y: top + rect.height };
+      }
+      let selectedNodeId = "node-hub";
+      function applyMindMapHighlight(nodeId) {
+        const activeId = nodeId || "node-hub";
+        const activeEl = document.getElementById(activeId);
+        if (activeEl && activeEl.dataset.note) mmNote.textContent = activeEl.dataset.note;
+        const allNodes = document.querySelectorAll(".mm-node"), allEdges = document.querySelectorAll(".mm-edge"), allLabels = document.querySelectorAll(".mm-edge-label");
+        if (activeId === "node-hub") {
+          allNodes.forEach((n) => { n.classList.toggle("lit", n.id === "node-hub"); n.classList.remove("dim"); });
+          allEdges.forEach((e) => { e.classList.add("lit"); e.classList.remove("dim"); });
+          allLabels.forEach((l) => { l.classList.add("lit"); l.classList.remove("dim"); });
+          return;
+        }
+        const connectedNodes = new Set([activeId]);
+        allEdges.forEach((e) => { const hit = e.dataset.from === activeId || e.dataset.to === activeId; e.classList.toggle("lit", hit); e.classList.toggle("dim", !hit); if (hit) { connectedNodes.add(e.dataset.from); connectedNodes.add(e.dataset.to); } });
+        allLabels.forEach((l) => { const hit = l.dataset.from === activeId || l.dataset.to === activeId; l.classList.toggle("lit", hit); l.classList.toggle("dim", !hit); });
+        allNodes.forEach((n) => { const isLit = connectedNodes.has(n.id); n.classList.toggle("lit", n.id === activeId); n.classList.toggle("dim", !isLit); });
+      }
+      function drawMindMapEdges() {
+        if (!mmCanvas || !mmSvg || !mmLabelsLayer) return;
+        const cRect = mmCanvas.getBoundingClientRect(); if (cRect.width === 0 || cRect.height === 0) return;
+        mmSvg.innerHTML = ""; mmLabelsLayer.innerHTML = ""; const ns = "http://www.w3.org/2000/svg";
+        edgeSpecs.forEach((sp) => {
+          const elA = document.getElementById(sp.from), elB = document.getElementById(sp.to); if (!elA || !elB) return;
+          const p1 = getAnchor(elA.getBoundingClientRect(), cRect, sp.fromSide, 0.5), p2 = getAnchor(elB.getBoundingClientRect(), cRect, sp.toSide, sp.toRatio);
+          let c1x, c1y, c2x, c2y;
+          if (sp.fromSide === "top" || sp.fromSide === "bottom") { c1x = p1.x; c1y = p1.y + (p2.y - p1.y) * 0.52; c2x = p2.x; c2y = p2.y - (p2.y - p1.y) * 0.52; }
+          else { c1x = p1.x + (p2.x - p1.x) * 0.5; c1y = p1.y; c2x = p2.x - (p2.x - p1.x) * 0.5; c2y = p2.y; }
+          const path = document.createElementNS(ns, "path"); path.setAttribute("d", `M ${p1.x} ${p1.y} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${p2.x} ${p2.y}`);
+          path.setAttribute("class", "mm-edge"); path.dataset.from = sp.from; path.dataset.to = sp.to; mmSvg.appendChild(path);
+          const mx = 0.125*p1.x + 0.375*c1x + 0.375*c2x + 0.125*p2.x, my = 0.125*p1.y + 0.375*c1y + 0.375*c2y + 0.125*p2.y;
+          const badge = document.createElement("div"); badge.className = "mm-edge-label"; badge.textContent = sp.label;
+          badge.style.left = `${mx}px`; badge.style.top = `${my}px`; badge.dataset.from = sp.from; badge.dataset.to = sp.to; mmLabelsLayer.appendChild(badge);
+        });
+        applyMindMapHighlight(selectedNodeId);
+      }
+      document.querySelectorAll(".mm-node").forEach((node) => {
+        node.addEventListener("mouseenter", () => applyMindMapHighlight(node.id));
+        node.addEventListener("mouseleave", () => applyMindMapHighlight(selectedNodeId));
+        node.addEventListener("click", (e) => { e.stopPropagation(); selectedNodeId = selectedNodeId === node.id ? "node-hub" : node.id; applyMindMapHighlight(selectedNodeId); });
+      });
+      mmCanvas.addEventListener("click", () => { selectedNodeId = "node-hub"; applyMindMapHighlight(selectedNodeId); });
+
+      function recalculateConnectors() { drawWorkflowConnectors(); drawMindMapEdges(); }
+      window.addEventListener("load", () => requestAnimationFrame(recalculateConnectors));
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => requestAnimationFrame(recalculateConnectors));
+      window.addEventListener("resize", () => requestAnimationFrame(recalculateConnectors));
+      if (window.ResizeObserver) { const ro = new ResizeObserver(() => requestAnimationFrame(recalculateConnectors)); if (mmCanvas) ro.observe(mmCanvas); if (snakeStage) ro.observe(snakeStage); }
+
+      const progressFill = document.getElementById("progressFill"), slideCounter = document.getElementById("slideCounter"), dotsEl = document.getElementById("dots"), prevBtn = document.getElementById("prevBtn"), nextBtn = document.getElementById("nextBtn"), ovGrid = document.getElementById("ovGrid"), overviewModal = document.getElementById("overviewModal");
+      slides.forEach((sl, i) => {
+        const d = document.createElement("button"); d.type = "button"; d.className = "dot" + (i === 0 ? " active" : ""); d.setAttribute("aria-label", `شريحة ${i + 1}`); d.addEventListener("click", () => goTo(i)); dotsEl.appendChild(d);
+        const ov = document.createElement("button"); ov.type = "button"; ov.className = "ov-item glass-card" + (i === 0 ? " active" : ""); ov.innerHTML = `<span class="ov-num">${i + 1} / ${total}</span><span class="ov-title">${sl.dataset.title}</span>`; ov.addEventListener("click", () => { goTo(i); toggleOverview(false); }); ovGrid.appendChild(ov);
+      });
+      function goTo(idx) {
+        const target = Math.max(0, Math.min(total - 1, idx)); if (target === current) return;
+        slides[current].classList.remove("active"); current = target; slides[current].classList.add("active"); slides[current].scrollTop = 0;
+        deck.classList.toggle("is-cover", current === 0); progressFill.style.width = `${((current + 1) / total) * 100}%`; slideCounter.textContent = `${current + 1} / ${total}`;
+        prevBtn.disabled = current === 0; nextBtn.disabled = current === total - 1;
+        dotsEl.querySelectorAll(".dot").forEach((d, i) => d.classList.toggle("active", i === current));
+        ovGrid.querySelectorAll(".ov-item").forEach((c, i) => c.classList.toggle("active", i === current));
+        if (current === 4 || current === 5) setTimeout(() => { requestAnimationFrame(recalculateConnectors); setTimeout(recalculateConnectors, 280); }, 60);
+      }
+      prevBtn.addEventListener("click", () => goTo(current - 1));
+      nextBtn.addEventListener("click", () => goTo(current + 1));
+      document.getElementById("startBtn").addEventListener("click", () => goTo(1));
+      document.getElementById("restartBtn").addEventListener("click", () => goTo(0));
+      function toggleOverview(force) { const open = typeof force === "boolean" ? force : !overviewModal.classList.contains("open"); overviewModal.classList.toggle("open", open); if (!open) requestAnimationFrame(() => setTimeout(recalculateConnectors, 60)); }
+      document.getElementById("overviewBtn").addEventListener("click", () => toggleOverview());
+      document.getElementById("closeOverviewBtn").addEventListener("click", () => toggleOverview(false));
+      overviewModal.addEventListener("click", (e) => { if (e.target === overviewModal) toggleOverview(false); });
+
+      let toastTimer = null;
+      function showToast(msg) {
+        let el = document.getElementById("fsToast");
+        if (!el) { el = document.createElement("div"); el.id = "fsToast"; el.className = "fs-toast glass-pill"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite"); document.body.appendChild(el); }
+        el.textContent = msg; el.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
+      }
+      const fullscreenBtn = document.getElementById("fullscreenBtn"), fullscreenLabel = fullscreenBtn.querySelector("span");
+      function syncFullscreenUI() {
+        const active = Boolean(document.fullscreenElement || document.webkitFullscreenElement || deck.classList.contains("is-focus"));
+        if (fullscreenLabel) fullscreenLabel.textContent = active ? "إنهاء ملء الشاشة" : "ملء الشاشة";
+        fullscreenBtn.setAttribute("aria-pressed", String(active));
+      }
+      function toggleFocusFallback(showNotice) {
+        const isNowFocus = deck.classList.toggle("is-focus"); syncFullscreenUI(); requestAnimationFrame(() => setTimeout(recalculateConnectors, 80));
+        if (showNotice && isNowFocus) showToast("المعاينة بتمنع ملء الشاشة الكامل — اتفعّل وضع التركيز (هيشتغل عادي لما تفتح الملف برّا)");
+      }
+      async function toggleFullscreen() {
+        const isNativeFull = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+        if (!isNativeFull && deck.classList.contains("is-focus")) { deck.classList.remove("is-focus"); syncFullscreenUI(); requestAnimationFrame(() => setTimeout(recalculateConnectors, 80)); return; }
+        if (isNativeFull) { try { if (document.exitFullscreen) await document.exitFullscreen(); else if (document.webkitExitFullscreen) await document.webkitExitFullscreen(); } catch (err) { console.warn("Exit fullscreen blocked:", err); } finally { syncFullscreenUI(); } return; }
+        const el = document.documentElement, reqFn = el.requestFullscreen || el.webkitRequestFullscreen;
+        const allowed = document.fullscreenEnabled !== false && document.webkitFullscreenEnabled !== false;
+        if (!reqFn || !allowed) { toggleFocusFallback(true); return; }
+        try { await reqFn.call(el); } catch (err) { console.warn("Fullscreen disallowed by permissions policy, using focus mode:", err); toggleFocusFallback(true); } finally { syncFullscreenUI(); }
+      }
+      fullscreenBtn.addEventListener("click", toggleFullscreen);
+      document.addEventListener("fullscreenchange", syncFullscreenUI);
+      document.addEventListener("webkitfullscreenchange", syncFullscreenUI);
+
+      window.addEventListener("keydown", (e) => {
+        const k = e.key.toLowerCase();
+        if (k === "escape") { toggleOverview(false); if (deck.classList.contains("is-focus")) { deck.classList.remove("is-focus"); syncFullscreenUI(); requestAnimationFrame(() => setTimeout(recalculateConnectors, 80)); } return; }
+        if (k === "o") { toggleOverview(); return; }
+        if (overviewModal.classList.contains("open")) return;
+        if (e.key === "ArrowLeft" || e.code === "Space") { e.preventDefault(); goTo(current + 1); }
+        else if (e.key === "ArrowRight") { e.preventDefault(); goTo(current - 1); }
+      });
+
+      let touchStartX = 0, touchEndX = 0;
+      stage.addEventListener("touchstart", (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+      stage.addEventListener("touchend", (e) => { touchEndX = e.changedTouches[0].screenX; const diff = touchEndX - touchStartX; if (Math.abs(diff) > 60) { if (diff > 0) goTo(current + 1); else goTo(current - 1); } }, { passive: true });
+      prevBtn.disabled = true;
+    })();
+  </script>
+</body>
+</html>
